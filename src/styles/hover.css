@@ -1,0 +1,156 @@
+/* SITE-1 hover / focus — bronze underline + interaction polish */
+
+.rl{display:block;overflow:hidden;padding-bottom:.08em;margin-bottom:-.08em}
+.rl__i{display:block;will-change:transform}
+
+.ux-underline{position:relative}
+.ux-underline::after{
+  content:"";position:absolute;left:0;right:0;bottom:0;height:1px;
+  background:#b08d57;transform:scaleX(0);transform-origin:left;
+  transition:transform .4s cubic-bezier(.22,.61,.36,1);
+}
+.hdr__nav a.ux-underline::after{/* keep prototype underline */ bottom:0}
+.ux-underline:hover::after,
+.ux-underline:focus-visible::after,
+.ux-underline.is-active::after,
+.ux-underline.is-current::after,
+.ux-underline:active::after{transform:scaleX(1)}
+.ux-underline:hover,
+.ux-underline:focus-visible{color:#e9e3da;opacity:1}
+
+.lang button.ux-underline::after{bottom:0}
+.plan__tabs button.ux-underline,
+.tabs button.ux-underline{position:relative}
+.plan__tabs button.ux-underline::after,
+.tabs button.ux-underline::after{
+  content:"";position:absolute;left:18px;right:18px;bottom:6px;height:1px;
+  background:#b08d57;transform:scaleX(0);transform-origin:left;
+  transition:transform .4s cubic-bezier(.22,.61,.36,1);
+}
+.plan__tabs button.ux-underline:hover::after,
+.plan__tabs button.ux-underline:focus-visible::after,
+.plan__tabs button.ux-underline.is-active::after,
+.tabs button.ux-underline:hover::after,
+.tabs button.ux-underline:focus-visible::after,
+.tabs button.ux-underline.is-active::after{transform:scaleX(1)}
+
+.ux-btn{position:relative;overflow:hidden;isolation:isolate}
+.ux-btn::before{
+  content:"";position:absolute;inset:0;z-index:-1;
+  background:linear-gradient(90deg,rgba(176,141,87,.35),rgba(176,141,87,.18));
+  transform:scaleX(0);transform-origin:left;
+  transition:transform .42s cubic-bezier(.22,.61,.36,1);
+}
+.ux-btn:hover::before,
+.ux-btn:focus-visible::before,
+.ux-btn:active::before{transform:scaleX(1)}
+.ux-btn svg,
+.ux-btn .btn-arrow{transition:transform .4s cubic-bezier(.22,.61,.36,1)}
+.ux-btn:hover svg,
+.ux-btn:focus-visible svg{transform:translateX(4px)}
+.btn--solid.ux-btn:hover{background:#fff}
+.btn--line.ux-btn:hover,
+.btn--line.ux-btn:focus-visible{border-color:#b08d57}
+
+.ux-heading em,
+.ux-heading .rl__i em{
+  transition:color .4s cubic-bezier(.22,.61,.36,1);
+}
+.ux-heading:hover em,
+.ux-heading:focus-within em,
+.ux-heading:active em{color:#b08d57}
+.ux-heading{position:relative}
+.ux-heading::after{
+  content:"";position:absolute;left:0;bottom:-6px;width:min(120px,40%);height:1px;
+  background:#b08d57;transform:scaleX(0);transform-origin:left;
+  transition:transform .42s cubic-bezier(.22,.61,.36,1);
+}
+.ux-heading:hover::after,
+.ux-heading:focus-within::after,
+.ux-heading:active::after{transform:scaleX(1)}
+
+.ux-eyebrow{transition:color .35s ease}
+.ux-eyebrow:hover,
+.ux-eyebrow:focus-visible{color:#c4b09a}
+
+.gi img{transition:transform 1.4s cubic-bezier(.22,.61,.36,1),opacity .8s}
+.gi:hover img,
+.gi:focus-visible img,
+.gi:active img{transform:scale(1.04)}
+.gi figcaption{
+  transition:opacity .45s cubic-bezier(.22,.61,.36,1),transform .45s cubic-bezier(.22,.61,.36,1);
+}
+.gi:hover figcaption,
+.gi:focus-visible figcaption,
+.gi:active figcaption{opacity:1;transform:none}
+
+.ux-crow{transition:padding .4s cubic-bezier(.22,.61,.36,1)}
+.ux-crow:hover,
+.ux-crow:focus-visible{padding-left:10px}
+.ux-crow:hover b,
+.ux-crow:focus-visible b{color:#fff}
+
+.link.ux-underline{padding-bottom:4px}
+.link.ux-underline::after{bottom:0;background:#b08d57}
+
+button.tour__card{
+  width:100%;text-align:left;border:0;padding:0;background:none;color:inherit;font:inherit;cursor:pointer;
+}
+
+/* Plan overlays */
+.plan__pane{
+  position:absolute;inset:clamp(16px,2.4vw,36px);
+  opacity:0;pointer-events:none;transform:scale(1.03);
+  transition:opacity .8s cubic-bezier(.22,.61,.36,1),transform 1.2s cubic-bezier(.22,.61,.36,1);
+}
+.plan__pane.is-active{opacity:1;pointer-events:auto;transform:none}
+.plan__pane img{
+  position:relative!important;inset:auto!important;margin:0!important;
+  width:100%!important;height:100%!important;max-width:100%!important;max-height:100%!important;
+  object-fit:contain;opacity:1!important;transform:none!important;
+  filter:brightness(.9) contrast(1.04);
+  border-radius:4px;box-shadow:0 20px 60px rgba(0,0,0,.55),0 0 0 1px rgba(207,208,210,.06);
+}
+.plan__pane.plan__2d img{background:#fff;filter:brightness(.85)}
+.plan__labels{position:absolute;inset:0;pointer-events:none}
+.plan-label{position:absolute;inset:0}
+.plan-label__line{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.plan-label__txt{
+  position:absolute;transform:translate(-50%,-50%);
+  font-family:var(--sans);font-size:clamp(9px,1.1vw,12px);letter-spacing:.12em;
+  text-transform:uppercase;color:#e9e3da;white-space:nowrap;
+  text-shadow:0 1px 8px rgba(0,0,0,.85);background:rgba(0,0,0,.35);padding:3px 7px;border-radius:2px;
+}
+.plan-label.is-callout .plan-label__txt{background:rgba(0,0,0,.55);border:1px solid rgba(176,141,87,.45)}
+
+@media (hover:none){
+  .ux-underline:hover::after{transform:scaleX(0)}
+  .ux-underline:active::after,
+  .ux-underline:focus-visible::after{transform:scaleX(1)}
+  .ux-btn:hover::before{transform:scaleX(0)}
+  .ux-btn:active::before,
+  .ux-btn:focus-visible::before{transform:scaleX(1)}
+  .ux-heading:hover::after{transform:scaleX(0)}
+  .ux-heading:active::after,
+  .ux-heading:focus-within::after{transform:scaleX(1)}
+  .ux-heading:hover em{color:inherit}
+  .ux-heading:active em{color:#b08d57}
+  .gi:hover img{transform:none}
+  .gi:active img{transform:scale(1.04)}
+}
+
+@media (prefers-reduced-motion:reduce){
+  .ux-underline::after,
+  .ux-btn::before,
+  .ux-heading::after,
+  .ux-btn svg,
+  .gi img,
+  .gi figcaption{transition:none!important;transform:none!important}
+  .ux-underline:hover::after,
+  .ux-underline:focus-visible::after,
+  .ux-underline.is-active::after{opacity:1;background:#b08d57;transform:scaleX(1)!important}
+  .ux-heading:hover em,
+  .ux-heading:focus-within em{color:#b08d57}
+  .ux-btn:hover,
+  .ux-btn:focus-visible{border-color:#b08d57}
+}

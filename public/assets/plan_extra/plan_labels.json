@@ -1,0 +1,136 @@
+{
+ "plan3d_iso_dark": {
+  "size": [
+   1920,
+   1080
+  ],
+  "rooms": {
+   "Mutfak": {
+    "label_center_pct": [
+     31.25,
+     53.8
+    ],
+    "mode": "in_room"
+   },
+   "Yatak Odası": {
+    "label_center_pct": [
+     70.81,
+     55.28
+    ],
+    "mode": "in_room"
+   },
+   "Salon": {
+    "label_center_pct": [
+     42.27,
+     38.15
+    ],
+    "mode": "in_room"
+   },
+   "Antre": {
+    "label_center_pct": [
+     49.51,
+     81.57
+    ],
+    "mode": "callout",
+    "anchor_pct": [
+     54.21,
+     60.27
+    ]
+   },
+   "Oturma Odası": {
+    "label_center_pct": [
+     58.05,
+     22.78
+    ],
+    "mode": "callout",
+    "anchor_pct": [
+     58.02,
+     47.75
+    ]
+   },
+   "Banyo": {
+    "label_center_pct": [
+     40.52,
+     80.97
+    ],
+    "mode": "callout",
+    "anchor_pct": [
+     44.67,
+     67.08
+    ]
+   },
+   "Ebeveyn Banyosu": {
+    "label_center_pct": [
+     67.5,
+     94.12
+    ],
+    "mode": "callout",
+    "anchor_pct": [
+     67.52,
+     70.94
+    ]
+   }
+  }
+ },
+ "plan3d_top_dark": {
+  "size": [
+   1600,
+   1600
+  ],
+  "rooms": {
+   "Banyo": {
+    "label_center_pct": [
+     73.88,
+     49.22
+    ],
+    "mode": "in_room"
+   },
+   "Antre": {
+    "label_center_pct": [
+     62.03,
+     39.06
+    ],
+    "mode": "in_room"
+   },
+   "Oturma Odası": {
+    "label_center_pct": [
+     36.66,
+     40.75
+    ],
+    "mode": "in_room"
+   },
+   "Mutfak": {
+    "label_center_pct": [
+     68.81,
+     79.62
+    ],
+    "mode": "in_room"
+   },
+   "Yatak Odası": {
+    "label_center_pct": [
+     36.66,
+     17.06
+    ],
+    "mode": "in_room"
+   },
+   "Salon": {
+    "label_center_pct": [
+     36.66,
+     72.88
+    ],
+    "mode": "in_room"
+   },
+   "Ebeveyn Banyosu": {
+    "label_center_pct": [
+     84.75,
+     11.97
+    ],
+    "mode": "callout",
+    "anchor_pct": [
+     65.4,
+     11.97
+    ]
+   }
+  }
+ }
+}
