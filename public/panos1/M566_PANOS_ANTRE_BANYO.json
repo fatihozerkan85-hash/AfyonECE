@@ -1,0 +1,1222 @@
+{
+  "stage": "PANO-B2b",
+  "schema_version": 3,
+  "updated": "PANO-B2g2 attempt01",
+  "eye_height_m": 1.6,
+  "warning": "Antre+banyo panos from PANO-B1 B finals. Load via ?extra=M566_PANOS_KITCHEN.json,M566_PANOS_ANTRE_BANYO.json. Do NOT merge into M566_PANOS2_POINTS.json until owner OK. Doors CLOSED in antre.",
+  "owner_decisions": {
+    "doors_closed_in_antre_panoramas": true,
+    "A02_NIGHT": "OWNER_ACCEPTED: QC metric counted furniture",
+    "day_preset": "A2 lights-on",
+    "door_only_room_transitions": true,
+    "no_room_switch_buttons": true
+  },
+  "yeni_klasor": "C:\\m566\\flatfinder-premium\\docs\\arch_source\\recovery\\stage_bx_antre_banyo\\run_20261118_101300_panob2",
+  "rooms": [
+    {
+      "room_id": "antre",
+      "label": "Antre",
+      "point_ids": [
+        "A01",
+        "A02",
+        "A03"
+      ]
+    },
+    {
+      "room_id": "banyo",
+      "label": "Banyo",
+      "point_ids": [
+        "B01"
+      ]
+    }
+  ],
+  "points": [
+    {
+      "id": "A01",
+      "label": "Antre — mutfak/banyo uç",
+      "room_id": "antre",
+      "xyz": [
+        18.65,
+        6.5,
+        0.23675
+      ],
+      "floor_z": -1.36325,
+      "eye_height_m": 1.6,
+      "default_yaw_rad": 0.0,
+      "default_yaw_deg": 0.0,
+      "render_camera_xyz": [
+        18.65,
+        6.5,
+        0.23675
+      ],
+      "status": "RENDERED",
+      "linked_points": [
+        {
+          "to": "A02",
+          "heading_yaw_rad": 0.0,
+          "distance_m": 1.5,
+          "world_delta_xyz": [
+            0.0,
+            1.5,
+            0.0
+          ],
+          "floor_delta_xyz": [
+            0.0,
+            1.5,
+            -1.6
+          ],
+          "visible": true,
+          "visible_center": true,
+          "ring_samples_visible": 8,
+          "ring_samples_total": 8,
+          "blocked_by": null,
+          "visible_rule": "center unobstructed AND >=4/8 ring samples (r=0.30 m)"
+        },
+        {
+          "to": "A03",
+          "heading_yaw_rad": 0.1194289260183392,
+          "distance_m": 3.7769034936042516,
+          "world_delta_xyz": [
+            0.45000000000000284,
+            3.75,
+            0.0
+          ],
+          "floor_delta_xyz": [
+            0.45000000000000284,
+            3.75,
+            -1.6
+          ],
+          "visible": true,
+          "visible_center": true,
+          "ring_samples_visible": 8,
+          "ring_samples_total": 8,
+          "blocked_by": null,
+          "visible_rule": "center unobstructed AND >=4/8 ring samples (r=0.30 m)"
+        }
+      ],
+      "panos": {
+        "DAY": {
+          "4k": "PANOB1_A01_DAY_4k.jpg",
+          "2k": "PANOB1_A01_DAY_2k.jpg"
+        },
+        "NIGHT": {
+          "4k": "PANOB1_A01_NIGHT_4k.jpg",
+          "2k": "PANOB1_A01_NIGHT_2k.jpg"
+        }
+      }
+    },
+    {
+      "id": "A02",
+      "label": "Antre — orta",
+      "room_id": "antre",
+      "xyz": [
+        18.65,
+        8.0,
+        0.23675
+      ],
+      "floor_z": -1.36325,
+      "eye_height_m": 1.6,
+      "default_yaw_rad": -0.04542327942157606,
+      "default_yaw_deg": -2.6026,
+      "render_camera_xyz": [
+        18.65,
+        8.0,
+        0.23675
+      ],
+      "status": "RENDERED",
+      "linked_points": [
+        {
+          "to": "A01",
+          "heading_yaw_rad": 3.141592653589793,
+          "distance_m": 1.5,
+          "world_delta_xyz": [
+            0.0,
+            -1.5,
+            0.0
+          ],
+          "floor_delta_xyz": [
+            0.0,
+            -1.5,
+            -1.6
+          ],
+          "visible": true,
+          "visible_center": true,
+          "ring_samples_visible": 8,
+          "ring_samples_total": 8,
+          "blocked_by": null,
+          "visible_rule": "center unobstructed AND >=4/8 ring samples (r=0.30 m)"
+        },
+        {
+          "to": "A03",
+          "heading_yaw_rad": 0.19739555984988197,
+          "distance_m": 2.294558781116754,
+          "world_delta_xyz": [
+            0.45000000000000284,
+            2.25,
+            0.0
+          ],
+          "floor_delta_xyz": [
+            0.45000000000000284,
+            2.25,
+            -1.6
+          ],
+          "visible": true,
+          "visible_center": true,
+          "ring_samples_visible": 8,
+          "ring_samples_total": 8,
+          "blocked_by": null,
+          "visible_rule": "center unobstructed AND >=4/8 ring samples (r=0.30 m)"
+        }
+      ],
+      "panos": {
+        "DAY": {
+          "4k": "PANOB1_A02_DAY_4k.jpg",
+          "2k": "PANOB1_A02_DAY_2k.jpg"
+        },
+        "NIGHT": {
+          "4k": "PANOB1_A02_NIGHT_4k.jpg",
+          "2k": "PANOB1_A02_NIGHT_2k.jpg"
+        }
+      }
+    },
+    {
+      "id": "A03",
+      "label": "Antre — giriş uç",
+      "room_id": "antre",
+      "xyz": [
+        19.1,
+        10.25,
+        0.23675
+      ],
+      "floor_z": -1.36325,
+      "eye_height_m": 1.6,
+      "default_yaw_rad": -2.9441970937399113,
+      "default_yaw_deg": -168.6901,
+      "render_camera_xyz": [
+        19.1,
+        10.25,
+        0.23675
+      ],
+      "status": "RENDERED",
+      "linked_points": [
+        {
+          "to": "A02",
+          "heading_yaw_rad": -2.9441970937399113,
+          "distance_m": 2.294558781116754,
+          "world_delta_xyz": [
+            -0.45000000000000284,
+            -2.25,
+            0.0
+          ],
+          "floor_delta_xyz": [
+            -0.45000000000000284,
+            -2.25,
+            -1.6
+          ],
+          "visible": true,
+          "visible_center": true,
+          "ring_samples_visible": 8,
+          "ring_samples_total": 8,
+          "blocked_by": null,
+          "visible_rule": "center unobstructed AND >=4/8 ring samples (r=0.30 m)"
+        },
+        {
+          "to": "A01",
+          "heading_yaw_rad": -3.022163727571454,
+          "distance_m": 3.7769034936042516,
+          "world_delta_xyz": [
+            -0.45000000000000284,
+            -3.75,
+            0.0
+          ],
+          "floor_delta_xyz": [
+            -0.45000000000000284,
+            -3.75,
+            -1.6
+          ],
+          "visible": true,
+          "visible_center": true,
+          "ring_samples_visible": 8,
+          "ring_samples_total": 8,
+          "blocked_by": null,
+          "visible_rule": "center unobstructed AND >=4/8 ring samples (r=0.30 m)"
+        }
+      ],
+      "panos": {
+        "DAY": {
+          "4k": "PANOB1_A03_DAY_4k.jpg",
+          "2k": "PANOB1_A03_DAY_2k.jpg"
+        },
+        "NIGHT": {
+          "4k": "PANOB1_A03_NIGHT_4k.jpg",
+          "2k": "PANOB1_A03_NIGHT_2k.jpg"
+        }
+      }
+    },
+    {
+      "id": "B01",
+      "label": "Banyo",
+      "room_id": "banyo",
+      "xyz": [
+        20.15,
+        7.16,
+        0.23675
+      ],
+      "floor_z": -1.36325,
+      "eye_height_m": 1.6,
+      "default_yaw_rad": 2.3972672687827967,
+      "default_yaw_deg": 137.3533,
+      "render_camera_xyz": [
+        20.15,
+        7.16,
+        0.23675
+      ],
+      "status": "RENDERED",
+      "linked_points": [],
+      "panos": {
+        "DAY": {
+          "4k": "PANOB1_B01_DAY_4k.jpg",
+          "2k": "PANOB1_B01_DAY_2k.jpg"
+        },
+        "NIGHT": {
+          "4k": "PANOB1_B01_NIGHT_4k.jpg",
+          "2k": "PANOB1_B01_NIGHT_2k.jpg"
+        }
+      }
+    }
+  ],
+  "transitions": [
+    {
+      "id": "door_antre_banyo_object870",
+      "type": "door",
+      "label": "Door",
+      "temporary": false,
+      "from_point": "A01",
+      "to_point": "B01",
+      "door_xyz": [
+        19.4041,
+        6.5018,
+        0.23675
+      ],
+      "threshold_xyz": [
+        19.2541,
+        6.5018,
+        -1.36325
+      ],
+      "threshold_back_xyz": [
+        19.5541,
+        6.5018,
+        -1.36325
+      ],
+      "label_xyz": [
+        19.4041,
+        6.5018,
+        0.80675
+      ],
+      "visible_from": {
+        "A01": true,
+        "B01": true
+      },
+      "visible_from_detail": {
+        "A01": {
+          "ring_center_visible": true,
+          "ring_center_blocked_by": null,
+          "ring_samples_visible": 8,
+          "label_visible": false,
+          "label_blocked_by": "Plane2115538534",
+          "visible": true
+        },
+        "B01": {
+          "ring_center_visible": true,
+          "ring_center_blocked_by": null,
+          "ring_samples_visible": 8,
+          "label_visible": false,
+          "label_blocked_by": "Plane2115538534",
+          "visible": true
+        },
+        "ignore_leaf": "Object870"
+      },
+      "bidirectional": true,
+      "arrival_yaw_rad": 0.8477770679250468,
+      "arrival_yaw_back_rad": 0.0,
+      "door_object": "Object870",
+      "hotspot_style": "door_circle_thumb",
+      "hotspot_xyz_by_source": {
+        "A01": [
+          19.254098925947417,
+          6.5014213784987,
+          0.23675
+        ],
+        "B01": [
+          19.5541,
+          6.5018,
+          0.23675
+        ]
+      },
+      "hotspot_height_m_above_floor": null,
+      "hotspot_note": "PANO-B2g2: opening-centre XY + 0.15 m toward source; Z = source eye height clamped to opening",
+      "thumbnail_by_source": {
+        "A01": "thumbs/THUMB_A01_to_B01.jpg",
+        "B01": "thumbs/THUMB_B01_to_A01.jpg"
+      },
+      "thumbnail_label_by_source": {
+        "A01": "Banyo",
+        "B01": "Antre"
+      },
+      "door_face_mid_z": 0.23675,
+      "objects_used_for_opening": [
+        "Object870"
+      ],
+      "pair_leaves": null
+    },
+    {
+      "id": "door_antre_salon_object868",
+      "type": "door",
+      "label": "Door",
+      "temporary": false,
+      "from_point": "A01",
+      "to_point": "P04_ENTRANCE",
+      "door_xyz": [
+        17.9365,
+        6.4528,
+        0.23675
+      ],
+      "threshold_xyz": [
+        18.0865,
+        6.4528,
+        -1.36325
+      ],
+      "threshold_back_xyz": [
+        17.7865,
+        6.4528,
+        -1.36325
+      ],
+      "label_xyz": [
+        17.9365,
+        6.4528,
+        0.80675
+      ],
+      "visible_from": {
+        "A01": true,
+        "P04_ENTRANCE": true
+      },
+      "visible_from_detail": {
+        "A01": {
+          "ring_center_visible": true,
+          "ring_center_blocked_by": null,
+          "ring_samples_visible": 8,
+          "label_visible": false,
+          "label_blocked_by": "Plane2115538510",
+          "visible": true
+        },
+        "P04_ENTRANCE": {
+          "ring_center_visible": true,
+          "ring_center_blocked_by": null,
+          "ring_samples_visible": 8,
+          "label_visible": false,
+          "label_blocked_by": "Plane2115538510",
+          "visible": true
+        },
+        "ignore_leaf": [
+          "Object868",
+          "Object793"
+        ]
+      },
+      "bidirectional": true,
+      "arrival_yaw_rad": 1.9855049581932904,
+      "arrival_yaw_back_rad": 0.0,
+      "door_object": "Object868",
+      "note": "Cross-file target P04_ENTRANCE by id only; salon record not copied",
+      "hotspot_style": "door_circle_thumb",
+      "hotspot_xyz_by_source": {
+        "A01": [
+          18.086164477404623,
+          6.4626808196667715,
+          0.23675
+        ],
+        "P04_ENTRANCE": [
+          17.7865,
+          6.4528,
+          0.0
+        ]
+      },
+      "hotspot_height_m_above_floor": null,
+      "hotspot_note": "PANO-B2g2: opening-centre XY + 0.15 m toward source; Z = source eye height clamped to opening",
+      "thumbnail_by_source": {
+        "A01": "thumbs/THUMB_A01_to_P04_ENTRANCE.jpg",
+        "P04_ENTRANCE": "thumbs/THUMB_P04_ENTRANCE_to_A01.jpg"
+      },
+      "thumbnail_label_by_source": {
+        "A01": "Salon",
+        "P04_ENTRANCE": "Antre"
+      },
+      "door_face_mid_z": 0.23675,
+      "objects_used_for_opening": [
+        "Object868",
+        "Object793"
+      ],
+      "pair_leaves": [
+        "Object868",
+        "Object793"
+      ]
+    },
+    {
+      "id": "door_antre_kitchen_object869",
+      "type": "door",
+      "label": "Door",
+      "temporary": false,
+      "from_point": "A01",
+      "to_point": "K02",
+      "door_xyz": [
+        18.66968822479248,
+        5.768395185470581,
+        0.23675
+      ],
+      "threshold_xyz": [
+        18.66968822479248,
+        5.918395185470581,
+        -1.36325
+      ],
+      "threshold_back_xyz": [
+        18.66968822479248,
+        5.618395185470581,
+        -1.36325
+      ],
+      "label_xyz": [
+        18.66968822479248,
+        5.768395185470581,
+        0.80675
+      ],
+      "visible_from": {
+        "A01": true,
+        "K02": true
+      },
+      "visible_from_detail": {
+        "A01": {
+          "ring_center_visible": true,
+          "ring_center_blocked_by": null,
+          "ring_samples_visible": 8,
+          "label_visible": false,
+          "label_blocked_by": "Plane2115538522",
+          "visible": true
+        },
+        "K02": {
+          "ring_center_visible": true,
+          "ring_center_blocked_by": null,
+          "ring_samples_visible": 8,
+          "label_visible": false,
+          "label_blocked_by": "Plane2115538522",
+          "visible": true
+        },
+        "ignore_leaf": [
+          "Object869",
+          "Object814"
+        ]
+      },
+      "bidirectional": true,
+      "arrival_yaw_rad": 2.7681261384003086,
+      "arrival_yaw_back_rad": 0.0,
+      "door_object": "Object869",
+      "note": "Cross-file target K02 by id only; kitchen record not copied. Closed-door owner decision.",
+      "hotspot_style": "door_circle_thumb",
+      "hotspot_xyz_by_source": {
+        "A01": [
+          18.66565303411149,
+          5.918340899768016,
+          0.23675
+        ],
+        "K02": [
+          18.669688,
+          5.618395,
+          0.0
+        ]
+      },
+      "hotspot_height_m_above_floor": null,
+      "hotspot_note": "PANO-B2g2: opening-centre XY + 0.15 m toward source; Z = source eye height clamped to opening",
+      "thumbnail_by_source": {
+        "A01": "thumbs/THUMB_A01_to_K02.jpg",
+        "K02": "thumbs/THUMB_K02_to_A01.jpg"
+      },
+      "thumbnail_label_by_source": {
+        "A01": "Mutfak",
+        "K02": "Antre"
+      },
+      "door_face_mid_z": 0.23675,
+      "objects_used_for_opening": [
+        "Object869",
+        "Object814"
+      ],
+      "pair_leaves": [
+        "Object869",
+        "Object814"
+      ]
+    },
+    {
+      "id": "door_antre_banyo_object870_from_A02",
+      "type": "door",
+      "label": "Door",
+      "temporary": false,
+      "from_point": "A02",
+      "to_point": "B01",
+      "door_xyz": [
+        19.404098510742188,
+        6.501774311065674,
+        0.23675
+      ],
+      "threshold_xyz": [
+        19.336660016821206,
+        6.635759569723743,
+        0.23675
+      ],
+      "bidirectional": false,
+      "door_object": "Object870",
+      "hotspot_style": "door_circle_thumb",
+      "hotspot_xyz_by_source": {
+        "A02": [
+          19.336660016821206,
+          6.635759569723743,
+          0.23675
+        ]
+      },
+      "hotspot_note": "PANO-B2g2 A02/A03 link; JSON-only (navLinksFor requires from_point match)",
+      "visible_from": {
+        "A02": true
+      },
+      "visible_from_detail": {
+        "A02": {
+          "visible": true,
+          "half_los": {
+            "visible": true,
+            "center_clear": true,
+            "ring_samples_visible": 5,
+            "ring_samples_total": 8,
+            "hits_clear_total": 6,
+            "rule": "center unobstructed AND >=4/8 ring (r=0.20) ignoring door leaves",
+            "blocked_samples": [
+              {
+                "kind": "ring3",
+                "hit_dist": 1.166917085647583
+              },
+              {
+                "kind": "ring4",
+                "hit_dist": 1.2009159326553345
+              },
+              {
+                "kind": "ring5",
+                "hit_dist": 1.1669169664382935
+              }
+            ]
+          },
+          "rule": "closed-door half-LOS ignoring leaves"
+        }
+      },
+      "thumbnail_by_source": {
+        "A02": "thumbs/THUMB_A01_to_B01.jpg"
+      },
+      "thumbnail_label_by_source": {
+        "A02": "Banyo"
+      },
+      "pair_leaves": null,
+      "objects_used_for_opening": [
+        "Object870"
+      ],
+      "parent_transition": "door_antre_banyo_object870",
+      "arrival_yaw_rad": 0.8477770679250468
+    },
+    {
+      "id": "door_antre_salon_object868_from_A02",
+      "type": "door",
+      "label": "Door",
+      "temporary": false,
+      "from_point": "A02",
+      "to_point": "P04_ENTRANCE",
+      "door_xyz": [
+        17.93649196624756,
+        6.452774286270142,
+        0.23675
+      ],
+      "threshold_xyz": [
+        17.999307423362136,
+        6.588988156149412,
+        0.23675
+      ],
+      "bidirectional": false,
+      "door_object": "Object868",
+      "hotspot_style": "door_circle_thumb",
+      "hotspot_xyz_by_source": {
+        "A02": [
+          17.999307423362136,
+          6.588988156149412,
+          0.23675
+        ]
+      },
+      "hotspot_note": "PANO-B2g2 A02/A03 link; JSON-only (navLinksFor requires from_point match)",
+      "visible_from": {
+        "A02": true
+      },
+      "visible_from_detail": {
+        "A02": {
+          "visible": true,
+          "half_los": {
+            "visible": true,
+            "center_clear": true,
+            "ring_samples_visible": 5,
+            "ring_samples_total": 8,
+            "hits_clear_total": 6,
+            "rule": "center unobstructed AND >=4/8 ring (r=0.20) ignoring door leaves",
+            "blocked_samples": [
+              {
+                "kind": "ring0",
+                "hit_dist": 1.1371873617172241
+              },
+              {
+                "kind": "ring1",
+                "hit_dist": 1.0483030080795288
+              },
+              {
+                "kind": "ring7",
+                "hit_dist": 1.0483030080795288
+              }
+            ]
+          },
+          "rule": "closed-door half-LOS ignoring leaves"
+        }
+      },
+      "thumbnail_by_source": {
+        "A02": "thumbs/THUMB_A01_to_P04_ENTRANCE.jpg"
+      },
+      "thumbnail_label_by_source": {
+        "A02": "Salon"
+      },
+      "pair_leaves": [
+        "Object868",
+        "Object793"
+      ],
+      "objects_used_for_opening": [
+        "Object868",
+        "Object793"
+      ],
+      "parent_transition": "door_antre_salon_object868",
+      "arrival_yaw_rad": 1.9855049581932904
+    },
+    {
+      "id": "door_antre_kitchen_object869_from_A02",
+      "type": "door",
+      "label": "Door",
+      "temporary": false,
+      "from_point": "A02",
+      "to_point": "K02",
+      "door_xyz": [
+        18.66968822479248,
+        5.768395185470581,
+        0.23675
+      ],
+      "threshold_xyz": [
+        18.668364908597372,
+        5.918389348137826,
+        0.23675
+      ],
+      "bidirectional": false,
+      "door_object": "Object869",
+      "hotspot_style": "door_circle_thumb",
+      "hotspot_xyz_by_source": {
+        "A02": [
+          18.668364908597372,
+          5.918389348137826,
+          0.23675
+        ]
+      },
+      "hotspot_note": "PANO-B2g2 A02/A03 link; JSON-only (navLinksFor requires from_point match)",
+      "visible_from": {
+        "A02": true
+      },
+      "visible_from_detail": {
+        "A02": {
+          "visible": true,
+          "half_los": {
+            "visible": true,
+            "center_clear": true,
+            "ring_samples_visible": 8,
+            "ring_samples_total": 8,
+            "hits_clear_total": 9,
+            "rule": "center unobstructed AND >=4/8 ring (r=0.20) ignoring door leaves",
+            "blocked_samples": []
+          },
+          "rule": "closed-door half-LOS ignoring leaves"
+        }
+      },
+      "thumbnail_by_source": {
+        "A02": "thumbs/THUMB_A01_to_K02.jpg"
+      },
+      "thumbnail_label_by_source": {
+        "A02": "Mutfak"
+      },
+      "pair_leaves": [
+        "Object869",
+        "Object814"
+      ],
+      "objects_used_for_opening": [
+        "Object869",
+        "Object814"
+      ],
+      "parent_transition": "door_antre_kitchen_object869",
+      "arrival_yaw_rad": 2.7681261384003086
+    },
+    {
+      "id": "door_antre_kitchen_object869_from_A03",
+      "type": "door",
+      "label": "Door",
+      "temporary": false,
+      "from_point": "A03",
+      "to_point": "K02",
+      "door_xyz": [
+        18.66968822479248,
+        5.768395185470581,
+        0.23675
+      ],
+      "threshold_xyz": [
+        18.684024890258158,
+        5.917708480335189,
+        0.23675
+      ],
+      "bidirectional": false,
+      "door_object": "Object869",
+      "hotspot_style": "door_circle_thumb",
+      "hotspot_xyz_by_source": {
+        "A03": [
+          18.684024890258158,
+          5.917708480335189,
+          0.23675
+        ]
+      },
+      "hotspot_note": "PANO-B2g2 A02/A03 link; JSON-only (navLinksFor requires from_point match)",
+      "visible_from": {
+        "A03": true
+      },
+      "visible_from_detail": {
+        "A03": {
+          "visible": true,
+          "half_los": {
+            "visible": true,
+            "center_clear": true,
+            "ring_samples_visible": 8,
+            "ring_samples_total": 8,
+            "hits_clear_total": 9,
+            "rule": "center unobstructed AND >=4/8 ring (r=0.20) ignoring door leaves",
+            "blocked_samples": []
+          },
+          "rule": "closed-door half-LOS ignoring leaves"
+        }
+      },
+      "thumbnail_by_source": {
+        "A03": "thumbs/THUMB_A01_to_K02.jpg"
+      },
+      "thumbnail_label_by_source": {
+        "A03": "Mutfak"
+      },
+      "pair_leaves": [
+        "Object869",
+        "Object814"
+      ],
+      "objects_used_for_opening": [
+        "Object869",
+        "Object814"
+      ],
+      "parent_transition": "door_antre_kitchen_object869",
+      "arrival_yaw_rad": 2.7681261384003086
+    }
+  ],
+  "hotspot_uv_expected": {
+    "A01": [
+      {
+        "kind": "point",
+        "to": "A02",
+        "uv_equirect": [
+          0.5,
+          0.7602645156777246
+        ],
+        "px_2k": [
+          1024,
+          778
+        ],
+        "world_floor": [
+          18.65,
+          8.0,
+          -1.36325
+        ]
+      },
+      {
+        "kind": "point",
+        "to": "A03",
+        "uv_equirect": [
+          0.5190077358444749,
+          0.6275491700052445
+        ],
+        "px_2k": [
+          1062,
+          642
+        ],
+        "world_floor": [
+          19.1,
+          10.25,
+          -1.36325
+        ]
+      },
+      {
+        "kind": "door",
+        "to": "B01",
+        "transition_id": "door_antre_banyo_object870",
+        "uv_equirect": [
+          0.7495257778580722,
+          0.8850845737723092
+        ],
+        "px_2k": [
+          1534,
+          905
+        ],
+        "world_floor": [
+          19.2541,
+          6.5018,
+          -1.36325
+        ]
+      },
+      {
+        "kind": "door",
+        "to": "P04_ENTRANCE",
+        "transition_id": "door_antre_salon_object868",
+        "uv_equirect": [
+          0.23669979223662496,
+          0.8918641541604838
+        ],
+        "px_2k": [
+          485,
+          912
+        ],
+        "world_floor": [
+          18.0865,
+          6.4528,
+          -1.36325
+        ]
+      },
+      {
+        "kind": "door",
+        "to": "K02",
+        "transition_id": "door_antre_kitchen_object869",
+        "uv_equirect": [
+          0.9946140518641542,
+          0.8889616543254037
+        ],
+        "px_2k": [
+          2036,
+          909
+        ],
+        "world_floor": [
+          18.66968822479248,
+          5.918395185470581,
+          -1.36325
+        ]
+      }
+    ],
+    "A02": [
+      {
+        "kind": "point",
+        "to": "A01",
+        "uv_equirect": [
+          0.9927705663570534,
+          0.7602645033081098
+        ],
+        "px_2k": [
+          2032,
+          778
+        ],
+        "world_floor": [
+          18.65,
+          6.5,
+          -1.36325
+        ]
+      },
+      {
+        "kind": "point",
+        "to": "A03",
+        "uv_equirect": [
+          0.5241872985066534,
+          0.6938229563394621
+        ],
+        "px_2k": [
+          1073,
+          710
+        ],
+        "world_floor": [
+          19.1,
+          10.25,
+          -1.36325
+        ]
+      }
+    ],
+    "A03": [
+      {
+        "kind": "point",
+        "to": "A02",
+        "uv_equirect": [
+          0.5628329136658593,
+          0.6938230039636603
+        ],
+        "px_2k": [
+          1152,
+          710
+        ],
+        "world_floor": [
+          18.65,
+          8.0,
+          -1.36325
+        ]
+      },
+      {
+        "kind": "point",
+        "to": "A01",
+        "uv_equirect": [
+          0.5504241502310658,
+          0.6275491852513941
+        ],
+        "px_2k": [
+          1127,
+          642
+        ],
+        "world_floor": [
+          18.65,
+          6.5,
+          -1.36325
+        ]
+      }
+    ],
+    "B01": [
+      {
+        "kind": "door",
+        "to": "A01",
+        "transition_id": "door_antre_banyo_object870",
+        "uv_equirect": [
+          0.49863691526492016,
+          0.8387397590975781
+        ],
+        "px_2k": [
+          1021,
+          858
+        ],
+        "world_floor": [
+          19.5541,
+          6.5018,
+          -1.36325
+        ]
+      }
+    ]
+  },
+  "link_summary": {
+    "pass": 12,
+    "total": 12,
+    "overall": "PASS",
+    "step2_gate": "PASS",
+    "P04_paired_with": "A01",
+    "P04_via_doors": [
+      "Object868",
+      "Object793"
+    ],
+    "K02_paired_with": "A01",
+    "K02_via_doors": [
+      "Object869",
+      "Object814"
+    ]
+  },
+  "kitchen_anchor_fix": {
+    "method": "Object869 mid-plane ±0.15 along ±Y",
+    "object869_bbox": {
+      "name": "Object869",
+      "xmin": 18.19680404663086,
+      "xmax": 19.1425724029541,
+      "ymin": 5.7513651847839355,
+      "ymax": 5.785425186157227,
+      "zmin": -1.3491144180297852,
+      "zmax": 0.7815812826156616,
+      "cx": 18.66968822479248,
+      "cy": 5.768395185470581,
+      "cz": -0.28376656770706177,
+      "dx": 0.9457683563232422,
+      "dy": 0.034060001373291016,
+      "dz": 2.1306957006454468
+    },
+    "object814_bbox": {
+      "name": "Object814",
+      "xmin": 18.179189682006836,
+      "xmax": 18.21324920654297,
+      "ymin": 4.987929821014404,
+      "ymax": 5.926232814788818,
+      "zmin": -1.3491146564483643,
+      "zmax": 0.7815808653831482,
+      "cx": 18.196219444274902,
+      "cy": 5.457081317901611,
+      "cz": -0.28376689553260803,
+      "dx": 0.03405952453613281,
+      "dy": 0.9383029937744141,
+      "dz": 2.1306955218315125
+    },
+    "opening_centre": [
+      18.66968822479248,
+      5.768395185470581,
+      0.23675
+    ],
+    "antre_side_anchor": [
+      18.66968822479248,
+      5.918395185470581,
+      0.23675
+    ],
+    "room_side_anchor": [
+      18.66968822479248,
+      5.618395185470581,
+      0.23675
+    ],
+    "anchors_outside_leaf_bboxes": "PASS",
+    "half_los_A01_to_antre_anchor": {
+      "status": "PASS",
+      "hit": null,
+      "dist_m": 0.5819
+    },
+    "half_los_K02_to_kitchen_anchor": {
+      "status": "PASS",
+      "hit": null,
+      "dist_m": 0.2297
+    },
+    "status": "PASS"
+  },
+  "p04_to_a01_diagnosis": {
+    "cause": "PANO-B2 drew a floor-threshold ring (z=floor) for door transitions; default/facing-door views left that ring below/off-screen (css y negative or outside frustum). Not merged-data loss: transition door_antre_salon_object868 was present with visible_from.P04=true; not suppressed with the temp transition (temp was P04↔K02). Fix: mid-height door-face circle on viewer-side leaf + thumbnail.",
+    "fix": "hotspot_xyz_by_source mid-height on leaf face; DoorHotspot renderer; no fallback button",
+    "status": "FIXED"
+  },
+  "thumbnails": {
+    "generated_from": "DAY 2K destination panos only",
+    "night_reuses_day": true,
+    "fov_deg": 60.0,
+    "max_edge_px": 192,
+    "items": {
+      "A01->B01": {
+        "path": "thumbs/THUMB_A01_to_B01.jpg",
+        "bytes": 8706,
+        "sha256": "48832406AA526633D382F89B6D607B8BDEDBD11D25863A638F9D7D93AB2BCD33",
+        "quality": 90,
+        "from": "A01",
+        "to": "B01",
+        "transition_id": "door_antre_banyo_object870",
+        "dest_room": "Banyo",
+        "source_pano": "PANOB1_B01_DAY_4k.jpg",
+        "arrival_yaw_rad": 0.8477770679250468,
+        "default_yaw_rad": 2.3972672687827967,
+        "rel_yaw_rad": -1.54949020085775,
+        "fov_deg": 100.0,
+        "out_px": 192,
+        "mode_used": "DAY",
+        "night_reuses_day_thumb": true,
+        "yaw_rel_rad": -1.67,
+        "pitch_rad": -0.6981317007977318,
+        "subject": "washing_machine_under_vanity",
+        "blender_object": "yiiding1368",
+        "blender_yaw_rel_to_default_rad": -0.5084217368308099,
+        "blender_pitch_rad": -1.1099367890149239,
+        "updated": "PANO-B2e-apply attempt03",
+        "updated_utc": "2026-11-18T12:21:58.738448+00:00",
+        "pitch_deg": -40.0,
+        "candidate": "C2"
+      },
+      "B01->A01": {
+        "path": "thumbs/THUMB_B01_to_A01.jpg",
+        "bytes": 7517,
+        "sha256": "C873C932EB0A8DBBAE9C4B10F6213B720DAC5967D5E78EA64347C30688A3ED00",
+        "quality": 90,
+        "from": "B01",
+        "to": "A01",
+        "transition_id": "door_antre_banyo_object870",
+        "dest_room": "Antre",
+        "source_pano": "PANOB1_A01_DAY_2k.jpg",
+        "arrival_yaw_rad": 0.0,
+        "default_yaw_rad": 0.0,
+        "rel_yaw_rad": 0.0,
+        "fov_deg": 60.0,
+        "out_px": 192,
+        "mode_used": "DAY",
+        "night_reuses_day_thumb": true
+      },
+      "A01->P04_ENTRANCE": {
+        "path": "thumbs/THUMB_A01_to_P04_ENTRANCE.jpg",
+        "bytes": 9639,
+        "sha256": "F24A8EE0B705F679E0AF5488C8E48518EBD8C8B01AB7F3A7BD4F2BF3E9AFA6CB",
+        "quality": 90,
+        "from": "A01",
+        "to": "P04_ENTRANCE",
+        "transition_id": "door_antre_salon_object868",
+        "dest_room": "Salon",
+        "source_pano": "PANOS4_P04_DAY_2k.jpg",
+        "arrival_yaw_rad": 1.9855049581932904,
+        "default_yaw_rad": 2.042657303462474,
+        "rel_yaw_rad": -0.05715234526918356,
+        "fov_deg": 60.0,
+        "out_px": 192,
+        "mode_used": "DAY",
+        "night_reuses_day_thumb": true
+      },
+      "P04_ENTRANCE->A01": {
+        "path": "thumbs/THUMB_P04_ENTRANCE_to_A01.jpg",
+        "bytes": 7517,
+        "sha256": "C873C932EB0A8DBBAE9C4B10F6213B720DAC5967D5E78EA64347C30688A3ED00",
+        "quality": 90,
+        "from": "P04_ENTRANCE",
+        "to": "A01",
+        "transition_id": "door_antre_salon_object868",
+        "dest_room": "Antre",
+        "source_pano": "PANOB1_A01_DAY_2k.jpg",
+        "arrival_yaw_rad": 0.0,
+        "default_yaw_rad": 0.0,
+        "rel_yaw_rad": 0.0,
+        "fov_deg": 60.0,
+        "out_px": 192,
+        "mode_used": "DAY",
+        "night_reuses_day_thumb": true
+      },
+      "A01->K02": {
+        "path": "thumbs/THUMB_A01_to_K02.jpg",
+        "bytes": 1452,
+        "sha256": "8F87F3896A831EC01F7BF29CDC217417A3839E01E8BE510610BE8E768331DA84",
+        "quality": 90,
+        "from": "A01",
+        "to": "K02",
+        "transition_id": "door_antre_kitchen_object869",
+        "dest_room": "Mutfak",
+        "source_pano": "KB10_K02_DAY_2k.jpg",
+        "arrival_yaw_rad": 2.7681261384003086,
+        "default_yaw_rad": 2.090214729309082,
+        "rel_yaw_rad": 0.6779114090912265,
+        "fov_deg": 60.0,
+        "out_px": 192,
+        "mode_used": "DAY",
+        "night_reuses_day_thumb": true
+      },
+      "K02->A01": {
+        "path": "thumbs/THUMB_K02_to_A01.jpg",
+        "bytes": 7517,
+        "sha256": "C873C932EB0A8DBBAE9C4B10F6213B720DAC5967D5E78EA64347C30688A3ED00",
+        "quality": 90,
+        "from": "K02",
+        "to": "A01",
+        "transition_id": "door_antre_kitchen_object869",
+        "dest_room": "Antre",
+        "source_pano": "PANOB1_A01_DAY_2k.jpg",
+        "arrival_yaw_rad": 0.0,
+        "default_yaw_rad": 0.0,
+        "rel_yaw_rad": 0.0,
+        "fov_deg": 60.0,
+        "out_px": 192,
+        "mode_used": "DAY",
+        "night_reuses_day_thumb": true
+      }
+    }
+  },
+  "updated_utc": "2026-11-18T12:50:58.703369+00:00",
+  "b2g2_note": "Door anchors at opening centre +0.15m toward source, Z=source eye height. A02/A03 door links are extra transitions (app requires from_point)."
+}

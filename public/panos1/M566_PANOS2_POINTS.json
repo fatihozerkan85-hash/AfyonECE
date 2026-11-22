@@ -1,0 +1,1101 @@
+{
+  "stage": "PANO-S4",
+  "schema_version": 4,
+  "updated": "2026-11-17T00:40:02",
+  "eye_height_m": 1.6,
+  "s1_render_point": "P01_LIVING_TV",
+  "rooms": [
+    {
+      "room_id": "salon",
+      "label": "Salon",
+      "point_ids": [
+        "P01_LIVING_TV",
+        "P02_SOFA_WINDOWS",
+        "P03_DINING",
+        "P04_ENTRANCE"
+      ],
+      "transitions": []
+    }
+  ],
+  "points": [
+    {
+      "id": "P01_LIVING_TV",
+      "label": "Living — TV wall",
+      "room_id": "salon",
+      "xyz": [
+        15.4,
+        3.6,
+        0.2679105758666993
+      ],
+      "floor_z": -1.3320894241333008,
+      "eye_height_m": 1.6,
+      "default_yaw_rad": -1.3745790765534238,
+      "default_yaw_deg": -78.75757969350128,
+      "viewer_yaw_rad": 1.3745790765534238,
+      "render_camera_xyz": [
+        15.4,
+        3.6,
+        0.2679105758666993
+      ],
+      "nearest_clearance_m": 1.4567260422525372,
+      "nearest_clearance_64_rays_m": 1.4567260422525372,
+      "nearest_hit": "Tulle_004",
+      "nearest_clearance_note": "PANO-S4 P01 replan: 64 rays at eye 1.60 m; required >= 0.60 m",
+      "status": "RENDERED",
+      "replan_note": "PANO-S4 Phase A review: P01 re-placed 2.2–3.2 m from TV plane, facing TV; P02–P04 frozen",
+      "linked_points": [
+        {
+          "to": "P03_DINING",
+          "heading_yaw_rad": -0.6189586644459772,
+          "distance_m": 1.80115104529014,
+          "world_delta_xyz": [
+            1.045,
+            1.467,
+            -0.005575656890869141
+          ],
+          "floor_delta_xyz": [
+            1.045,
+            1.467,
+            -1.6055756568908692
+          ],
+          "visible": true,
+          "visible_center": true,
+          "ring_samples_visible": 5,
+          "ring_samples_total": 8,
+          "blocked_by": null,
+          "visible_rule": "center unobstructed AND >=4/8 ring samples (r=0.30 m)"
+        },
+        {
+          "to": "P04_ENTRANCE",
+          "heading_yaw_rad": -0.7499520231387338,
+          "distance_m": 2.9931038895115276,
+          "world_delta_xyz": [
+            2.040000000000001,
+            2.19,
+            -0.031159162521362305
+          ],
+          "floor_delta_xyz": [
+            2.040000000000001,
+            2.19,
+            -1.6311591625213624
+          ],
+          "visible": true,
+          "visible_center": true,
+          "ring_samples_visible": 7,
+          "ring_samples_total": 8,
+          "blocked_by": null,
+          "visible_rule": "center unobstructed AND >=4/8 ring samples (r=0.30 m)"
+        }
+      ],
+      "tv_screen_quad": {
+        "object": "Tv",
+        "material_display": "display_for_tv",
+        "corners_world": [
+          [
+            17.875598907470703,
+            4.778271198272705,
+            0.11901207268238068
+          ],
+          [
+            17.875598907470703,
+            3.405902147293091,
+            0.11901205778121948
+          ],
+          [
+            17.875598907470703,
+            3.405902147293091,
+            -0.672126293182373
+          ],
+          [
+            17.875598907470703,
+            4.778271198272705,
+            -0.672126293182373
+          ]
+        ],
+        "corners_cam_local": [
+          [
+            -0.6730170249938965,
+            -0.14889858663082123,
+            -2.657810926437378
+          ],
+          [
+            0.6730175018310547,
+            -0.14889858663082123,
+            -2.3902530670166016
+          ],
+          [
+            0.6730175018310547,
+            -0.940036952495575,
+            -2.3902530670166016
+          ],
+          [
+            -0.6730170249938965,
+            -0.940036952495575,
+            -2.657810926437378
+          ]
+        ],
+        "corners_cam_local_note": "camera-local metres (x right, y up, -z forward at image centre), TL,TR,BR,BL",
+        "grid": "planar-exact: bilinear on the screen plane in camera-local space -> direction -> (u,vTop)",
+        "uv_planar_grid_px2k": {
+          "grid": 32,
+          "edge_max": {
+            "top": 5.201973879015885e-14,
+            "bottom": 1.0856293312728804e-13,
+            "left": 3.618764437576268e-14,
+            "right": 3.618764437576268e-14
+          },
+          "edge_max_overall": 1.0856293312728804e-13,
+          "interior_texel_max": 0.008448820388297943,
+          "corner_uv_delta_vs_uvs_equirect_max": 0.0
+        },
+        "uvs_equirect": [
+          [
+            0.46052812270401094,
+            0.5172700888020072
+          ],
+          [
+            0.5436819239155759,
+            0.5190638237126082
+          ],
+          [
+            0.5436819239155759,
+            0.6151923696224417
+          ],
+          [
+            0.46052812270401094,
+            0.6051396173423071
+          ]
+        ],
+        "order": "TL,TR,BR,BL (v=0 top)",
+        "camera_xyz_used": [
+          15.4,
+          3.6,
+          0.2679105758666993
+        ],
+        "default_yaw_rad_used": -1.3745790765534238,
+        "front_facing": true,
+        "view_angle_from_normal_deg": 16.512414152477717,
+        "distance_to_center_m": 2.582089577851422,
+        "occlusion_per_corner": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "occluders_per_corner": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "occluded": false,
+        "fully_occluded": false,
+        "occluded_fraction_grid9x9": 0.0,
+        "occluders_grid": {},
+        "uv_bilinear_vs_planar_px2k": {
+          "edge_max": {
+            "top": 0.6519770508402378,
+            "right": 3.8605890495091444e-05,
+            "bottom": 3.66111882424079,
+            "left": 4.799682994871546e-05
+          },
+          "edge_max_overall": 3.66111882424079,
+          "interior_max_same_param": 5.888290047477341
+        },
+        "uv_source": "blender_3d_cam_local",
+        "tv_status": "PASS",
+        "tv_status_reason": null,
+        "rendered": true,
+        "uv_verify": "PANOS4_TV_MARKER_VERIFY_P01.jpg (4 markers, ±2 px gate)",
+        "note": "OLD PANOS2_TV_MARKER_VERIFY_P01 UVs invalid after P01 move; new reference = PANOS4_TV_MARKER_VERIFY_P01.jpg when produced",
+        "marker_gate_pass": true,
+        "marker_verify_file": "PANOS4_TV_MARKER_VERIFY_P01.jpg",
+        "uvs_equirect_marker_verified": [
+          [
+            0.46052812270401094,
+            0.5172700888020072
+          ],
+          [
+            0.5436819239155759,
+            0.5190638237126082
+          ],
+          [
+            0.5436819239155759,
+            0.6151923696224417
+          ],
+          [
+            0.46052812270401094,
+            0.6051396173423071
+          ]
+        ]
+      },
+      "tv_status": "PASS",
+      "tv_marker_verify_status": "PASS",
+      "ray_down_hit_object": "Kower_004-003",
+      "ray_down_hit_class": "rug",
+      "dist_to_tv_screen_plane_m": 2.4755992889404297,
+      "view_angle_from_screen_normal_deg": 16.512414152477717,
+      "footprint_ring_r_m": 0.3,
+      "footprint_ring_hits": [
+        {
+          "i": 0,
+          "xy": [
+            15.7,
+            3.6
+          ],
+          "hit": {
+            "object": "Kower_004-003",
+            "z": -1.3312643766403198,
+            "normal_z": 0.999855637550354
+          },
+          "ok": true
+        },
+        {
+          "i": 1,
+          "xy": [
+            15.6121,
+            3.8121
+          ],
+          "hit": {
+            "object": "Kower_004-003",
+            "z": -1.3327206373214722,
+            "normal_z": 0.9999411106109619
+          },
+          "ok": true
+        },
+        {
+          "i": 2,
+          "xy": [
+            15.4,
+            3.9
+          ],
+          "hit": {
+            "object": "Kower_004-003",
+            "z": -1.3355554342269897,
+            "normal_z": 0.9996422529220581
+          },
+          "ok": true
+        },
+        {
+          "i": 3,
+          "xy": [
+            15.1879,
+            3.8121
+          ],
+          "hit": {
+            "object": "Kower_004-003",
+            "z": -1.3419020175933838,
+            "normal_z": 0.9996377825737
+          },
+          "ok": true
+        },
+        {
+          "i": 4,
+          "xy": [
+            15.1,
+            3.6
+          ],
+          "hit": {
+            "object": "Kower_004-003",
+            "z": -1.3364148139953613,
+            "normal_z": 0.9987428784370422
+          },
+          "ok": true
+        },
+        {
+          "i": 5,
+          "xy": [
+            15.1879,
+            3.3879
+          ],
+          "hit": {
+            "object": "Kower_004-003",
+            "z": -1.3287640810012817,
+            "normal_z": 0.9998413324356079
+          },
+          "ok": true
+        },
+        {
+          "i": 6,
+          "xy": [
+            15.4,
+            3.3
+          ],
+          "hit": {
+            "object": "Kower_004-003",
+            "z": -1.3350539207458496,
+            "normal_z": 0.999654233455658
+          },
+          "ok": true
+        },
+        {
+          "i": 7,
+          "xy": [
+            15.6121,
+            3.3879
+          ],
+          "hit": {
+            "object": "Kower_004-003",
+            "z": -1.3300955295562744,
+            "normal_z": 0.9998797178268433
+          },
+          "ok": true
+        }
+      ],
+      "footprint_all_floor_or_rug": true,
+      "outdegree_visible": 2,
+      "visible_out": [
+        "P03_DINING",
+        "P04_ENTRANCE"
+      ],
+      "hidden_out": [],
+      "panos": {
+        "DAY": {
+          "4k": "PANOS4_P01_DAY.jpg",
+          "2k": "PANOS4_P01_DAY_2k.jpg"
+        },
+        "NIGHT": {
+          "4k": "PANOS4_P01_NIGHT.jpg",
+          "2k": "PANOS4_P01_NIGHT_2k.jpg"
+        }
+      }
+    },
+    {
+      "id": "P02_SOFA_WINDOWS",
+      "label": "Sofa / windows",
+      "room_id": "salon",
+      "xyz": [
+        16.0,
+        3.2,
+        0.27066383361816415
+      ],
+      "floor_z": -1.329336166381836,
+      "eye_height_m": 1.6,
+      "default_yaw_rad": 0.41822432957922945,
+      "default_yaw_deg": 23.962488974578203,
+      "viewer_yaw_rad": -0.41822432957922945,
+      "render_camera_xyz": [
+        16.0,
+        3.2,
+        0.27066383361816415
+      ],
+      "nearest_clearance_m": 1.3093247378951598,
+      "nearest_clearance_64_rays_m": 1.3093247378951598,
+      "nearest_hit": "对象3436",
+      "nearest_clearance_note": "PANO-S4: 64 rays at eye 1.60 m; required >= 0.50 m (owner: prefer 0.60, allow 0.50)",
+      "status": "RENDERED",
+      "replan_note": "PANO-S4 Phase A (relaxed connectivity deg>=1)",
+      "linked_points": [
+        {
+          "to": "P03_DINING",
+          "heading_yaw_rad": -0.23398454019999393,
+          "distance_m": 1.9193184651899537,
+          "world_delta_xyz": [
+            0.4450000000000003,
+            1.867,
+            -0.008328914642333984
+          ],
+          "floor_delta_xyz": [
+            0.4450000000000003,
+            1.867,
+            -1.608328914642334
+          ],
+          "visible": true,
+          "visible_center": true,
+          "ring_samples_visible": 5,
+          "ring_samples_total": 8,
+          "blocked_by": null,
+          "visible_rule": "center unobstructed AND >=4/8 ring samples (r=0.30 m)"
+        },
+        {
+          "to": "P04_ENTRANCE",
+          "heading_yaw_rad": -0.5074262657703088,
+          "distance_m": 2.963587362007195,
+          "world_delta_xyz": [
+            1.4400000000000013,
+            2.59,
+            -0.03391242027282715
+          ],
+          "floor_delta_xyz": [
+            1.4400000000000013,
+            2.59,
+            -1.6339124202728272
+          ],
+          "visible": true,
+          "visible_center": true,
+          "ring_samples_visible": 7,
+          "ring_samples_total": 8,
+          "blocked_by": null,
+          "visible_rule": "center unobstructed AND >=4/8 ring samples (r=0.30 m)"
+        }
+      ],
+      "tv_screen_quad": {
+        "object": "Tv",
+        "material_display": "display_for_tv",
+        "corners_world": [
+          [
+            17.875598907470703,
+            4.778271198272705,
+            0.11901207268238068
+          ],
+          [
+            17.875598907470703,
+            3.405902147293091,
+            0.11901205778121948
+          ],
+          [
+            17.875598907470703,
+            3.405902147293091,
+            -0.672126293182373
+          ],
+          [
+            17.875598907470703,
+            4.778271198272705,
+            -0.672126293182373
+          ]
+        ],
+        "corners_cam_local": [
+          [
+            2.3549399375915527,
+            -0.15165181457996368,
+            -0.6804893016815186
+          ],
+          [
+            1.7975678443908691,
+            -0.1516517698764801,
+            0.5735971927642822
+          ],
+          [
+            1.7975678443908691,
+            -0.9427900910377502,
+            0.5735971927642822
+          ],
+          [
+            2.3549399375915527,
+            -0.942790150642395,
+            -0.6804893016815186
+          ]
+        ],
+        "corners_cam_local_note": "camera-local metres (x right, y up, -z forward at image centre), TL,TR,BR,BL",
+        "grid": "planar-exact: bilinear on the screen plane in camera-local space -> direction -> (u,vTop)",
+        "uv_planar_grid_px2k": {
+          "grid": 32,
+          "edge_max": {
+            "top": 5.343331864858708e-14,
+            "bottom": 8.029133595872344e-14,
+            "left": 3.618764437576268e-14,
+            "right": 7.237528875152536e-14
+          },
+          "edge_max_overall": 8.029133595872344e-14,
+          "interior_texel_max": 0.015526370393153978,
+          "corner_uv_delta_vs_uvs_equirect_max": 0.0
+        },
+        "uvs_equirect": [
+          [
+            0.7052296938516843,
+            0.5196675572117481
+          ],
+          [
+            0.7991602474975934,
+            0.5255284228302762
+          ],
+          [
+            0.7991602474975934,
+            0.6474968294382478
+          ],
+          [
+            0.7052296938516843,
+            0.6168736439249924
+          ]
+        ],
+        "order": "TL,TR,BR,BL (v=0 top)",
+        "camera_xyz_used": [
+          16.0,
+          3.2,
+          0.27066383361816415
+        ],
+        "default_yaw_rad_used": 0.41822432957922945,
+        "front_facing": true,
+        "view_angle_from_normal_deg": 29.160748746838085,
+        "distance_to_center_m": 2.147822357892187,
+        "occlusion_per_corner": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "occluders_per_corner": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "occluded": false,
+        "fully_occluded": false,
+        "occluded_fraction_grid9x9": 0.0,
+        "occluders_grid": {},
+        "uv_bilinear_vs_planar_px2k": {
+          "edge_max": {
+            "top": 1.0435899676774743,
+            "right": 4.5496926077248645e-05,
+            "bottom": 5.663768062951566,
+            "left": 4.331160880610696e-05
+          },
+          "edge_max_overall": 5.663768062951566,
+          "interior_max_same_param": 13.835662480078781
+        },
+        "uv_source": "blender_3d_cam_local",
+        "tv_status": "PASS",
+        "tv_status_reason": null,
+        "rendered": false,
+        "note": "Point not marker-rendered. Quad UVs valid only for a render from exactly camera_xyz_used / default_yaw_rad_used."
+      },
+      "tv_status": "PASS",
+      "outdegree_visible": 2,
+      "visible_out": [
+        "P03_DINING",
+        "P04_ENTRANCE"
+      ],
+      "hidden_out": [],
+      "panos": {
+        "DAY": {
+          "4k": "PANOS4_P02_DAY.jpg",
+          "2k": "PANOS4_P02_DAY_2k.jpg"
+        },
+        "NIGHT": {
+          "4k": "PANOS4_P02_NIGHT.jpg",
+          "2k": "PANOS4_P02_NIGHT_2k.jpg"
+        }
+      }
+    },
+    {
+      "id": "P03_DINING",
+      "label": "Dining",
+      "room_id": "salon",
+      "xyz": [
+        16.445,
+        5.067,
+        0.26233491897583017
+      ],
+      "floor_z": -1.33766508102417,
+      "eye_height_m": 1.6,
+      "default_yaw_rad": 0.4622136211238342,
+      "default_yaw_deg": 26.482889723854573,
+      "viewer_yaw_rad": -0.4622136211238342,
+      "render_camera_xyz": [
+        16.445,
+        5.067,
+        0.26233491897583017
+      ],
+      "nearest_clearance_m": 1.4876860932941807,
+      "nearest_clearance_64_rays_m": 1.4876860932941807,
+      "nearest_hit": "Object799",
+      "nearest_clearance_note": "PANO-S4: 64 rays at eye 1.60 m; required >= 0.50 m (owner: prefer 0.60, allow 0.50)",
+      "status": "RENDERED",
+      "replan_note": "PANO-S4 Phase A (relaxed connectivity deg>=1)",
+      "dist_to_dining_edge_m": 0.5799297409057615,
+      "linked_points": [
+        {
+          "to": "P01_LIVING_TV",
+          "heading_yaw_rad": 2.522633989143816,
+          "distance_m": 1.80115104529014,
+          "world_delta_xyz": [
+            -1.045,
+            -1.467,
+            0.005575656890869141
+          ],
+          "floor_delta_xyz": [
+            -1.045,
+            -1.467,
+            -1.594424343109131
+          ],
+          "visible": true,
+          "visible_center": true,
+          "ring_samples_visible": 5,
+          "ring_samples_total": 8,
+          "blocked_by": null,
+          "visible_rule": "center unobstructed AND >=4/8 ring samples (r=0.30 m)"
+        },
+        {
+          "to": "P02_SOFA_WINDOWS",
+          "heading_yaw_rad": 2.9076081133897995,
+          "distance_m": 1.9193184651899537,
+          "world_delta_xyz": [
+            -0.4450000000000003,
+            -1.867,
+            0.008328914642333984
+          ],
+          "floor_delta_xyz": [
+            -0.4450000000000003,
+            -1.867,
+            -1.591671085357666
+          ],
+          "visible": true,
+          "visible_center": true,
+          "ring_samples_visible": 6,
+          "ring_samples_total": 8,
+          "blocked_by": null,
+          "visible_rule": "center unobstructed AND >=4/8 ring samples (r=0.30 m)"
+        }
+      ],
+      "tv_screen_quad": {
+        "object": "Tv",
+        "material_display": "display_for_tv",
+        "corners_world": [
+          [
+            17.875598907470703,
+            4.778271198272705,
+            0.11901207268238068
+          ],
+          [
+            17.875598907470703,
+            3.405902147293091,
+            0.11901205778121948
+          ],
+          [
+            17.875598907470703,
+            3.405902147293091,
+            -0.672126293182373
+          ],
+          [
+            17.875598907470703,
+            4.778271198272705,
+            -0.672126293182373
+          ]
+        ],
+        "corners_cam_local": [
+          [
+            1.1517302989959717,
+            -0.14332279562950134,
+            0.8963794708251953
+          ],
+          [
+            0.5397489070892334,
+            -0.14332276582717896,
+            2.1247425079345703
+          ],
+          [
+            0.5397489070892334,
+            -0.9344611167907715,
+            2.1247425079345703
+          ],
+          [
+            1.1517302989959717,
+            -0.9344611763954163,
+            0.8963794708251953
+          ]
+        ],
+        "corners_cam_local_note": "camera-local metres (x right, y up, -z forward at image centre), TL,TR,BR,BL",
+        "grid": "planar-exact: bilinear on the screen plane in camera-local space -> direction -> (u,vTop)",
+        "uv_planar_grid_px2k": {
+          "grid": 32,
+          "edge_max": {
+            "top": 6.785183320455503e-14,
+            "bottom": 1.0856293312728804e-13,
+            "left": 1.6284439969093205e-13,
+            "right": 6.33283776575847e-14
+          },
+          "edge_max_overall": 1.6284439969093205e-13,
+          "interior_texel_max": 0.031671272734153655,
+          "corner_uv_delta_vs_uvs_equirect_max": 0.0
+        },
+        "uvs_equirect": [
+          [
+            0.8552590096751711,
+            0.5311592824742455
+          ],
+          [
+            0.960407304282314,
+            0.520780794654237
+          ],
+          [
+            0.960407304282314,
+            0.6282592508452672
+          ],
+          [
+            0.8552590096751711,
+            0.6812824629908504
+          ]
+        ],
+        "order": "TL,TR,BR,BL (v=0 top)",
+        "camera_xyz_used": [
+          16.445,
+          5.067,
+          0.26233491897583017
+        ],
+        "default_yaw_rad_used": 0.4622136211238342,
+        "front_facing": true,
+        "view_angle_from_normal_deg": 37.90618243394519,
+        "distance_to_center_m": 1.8131393751845457,
+        "occlusion_per_corner": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "occluders_per_corner": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "occluded": false,
+        "fully_occluded": false,
+        "occluded_fraction_grid9x9": 0.0,
+        "occluders_grid": {},
+        "uv_bilinear_vs_planar_px2k": {
+          "edge_max": {
+            "top": 1.5195322038383452,
+            "right": 2.5906826977006858e-05,
+            "bottom": 8.570412294235744,
+            "left": 0.00011674630195557256
+          },
+          "edge_max_overall": 8.570412294235744,
+          "interior_max_same_param": 23.189786439030115
+        },
+        "uv_source": "blender_3d_cam_local",
+        "tv_status": "PASS",
+        "tv_status_reason": null,
+        "rendered": false,
+        "note": "Point not marker-rendered. Quad UVs valid only for a render from exactly camera_xyz_used / default_yaw_rad_used."
+      },
+      "tv_status": "PASS",
+      "outdegree_visible": 2,
+      "visible_out": [
+        "P01_LIVING_TV",
+        "P02_SOFA_WINDOWS"
+      ],
+      "hidden_out": [],
+      "panos": {
+        "DAY": {
+          "4k": "PANOS4_P03_DAY.jpg",
+          "2k": "PANOS4_P03_DAY_2k.jpg"
+        },
+        "NIGHT": {
+          "4k": "PANOS4_P03_NIGHT.jpg",
+          "2k": "PANOS4_P03_NIGHT_2k.jpg"
+        }
+      }
+    },
+    {
+      "id": "P04_ENTRANCE",
+      "label": "Entrance (by the door)",
+      "room_id": "salon",
+      "xyz": [
+        17.44,
+        5.79,
+        0.236751413345337
+      ],
+      "floor_z": -1.363248586654663,
+      "eye_height_m": 1.6,
+      "default_yaw_rad": 2.042657303462474,
+      "default_yaw_deg": 117.03564247997319,
+      "viewer_yaw_rad": -2.042657303462474,
+      "render_camera_xyz": [
+        17.44,
+        5.79,
+        0.236751413345337
+      ],
+      "nearest_clearance_m": 0.5266113281250075,
+      "nearest_clearance_64_rays_m": 0.5266113281250075,
+      "nearest_hit": "Layer:ALTLIK",
+      "nearest_clearance_note": "PANO-S4: 64 rays at eye 1.60 m; required >= 0.50 m (owner: prefer 0.60, allow 0.50)",
+      "status": "RENDERED",
+      "replan_note": "PANO-S4 Phase A (relaxed connectivity deg>=1)",
+      "dist_to_door_m": 0.9329396714677809,
+      "clearance_relaxed_note": "clearance 0.527 m < 0.60; accepted under owner allow-0.50 rule",
+      "linked_points": [
+        {
+          "to": "P01_LIVING_TV",
+          "heading_yaw_rad": 2.3916406304510596,
+          "distance_m": 2.9931038895115276,
+          "world_delta_xyz": [
+            -2.040000000000001,
+            -2.19,
+            0.031159162521362305
+          ],
+          "floor_delta_xyz": [
+            -2.040000000000001,
+            -2.19,
+            -1.5688408374786378
+          ],
+          "visible": false,
+          "visible_center": false,
+          "ring_samples_visible": 0,
+          "ring_samples_total": 8,
+          "blocked_by": "Table183-Model3dpro.com05",
+          "visible_rule": "center unobstructed AND >=4/8 ring samples (r=0.30 m)"
+        },
+        {
+          "to": "P02_SOFA_WINDOWS",
+          "heading_yaw_rad": 2.6341663878194845,
+          "distance_m": 2.963587362007195,
+          "world_delta_xyz": [
+            -1.4400000000000013,
+            -2.59,
+            0.03391242027282715
+          ],
+          "floor_delta_xyz": [
+            -1.4400000000000013,
+            -2.59,
+            -1.566087579727173
+          ],
+          "visible": true,
+          "visible_center": true,
+          "ring_samples_visible": 4,
+          "ring_samples_total": 8,
+          "blocked_by": null,
+          "visible_rule": "center unobstructed AND >=4/8 ring samples (r=0.30 m)"
+        }
+      ],
+      "tv_screen_quad": {
+        "object": "Tv",
+        "material_display": "display_for_tv",
+        "corners_world": [
+          [
+            17.875598907470703,
+            4.778271198272705,
+            0.11901207268238068
+          ],
+          [
+            17.875598907470703,
+            3.405902147293091,
+            0.11901205778121948
+          ],
+          [
+            17.875598907470703,
+            3.405902147293091,
+            -0.672126293182373
+          ],
+          [
+            17.875598907470703,
+            4.778271198272705,
+            -0.672126293182373
+          ]
+        ],
+        "corners_cam_local": [
+          [
+            -1.0991699695587158,
+            -0.11773933470249176,
+            -0.07187820225954056
+          ],
+          [
+            -2.3215720653533936,
+            -0.11773937940597534,
+            -0.6956813335418701
+          ],
+          [
+            -2.3215720653533936,
+            -0.9088777303695679,
+            -0.6956813335418701
+          ],
+          [
+            -1.0991699695587158,
+            -0.9088776707649231,
+            -0.07187816500663757
+          ]
+        ],
+        "corners_cam_local_note": "camera-local metres (x right, y up, -z forward at image centre), TL,TR,BR,BL",
+        "grid": "planar-exact: bilinear on the screen plane in camera-local space -> direction -> (u,vTop)",
+        "uv_planar_grid_px2k": {
+          "grid": 32,
+          "edge_max": {
+            "top": 6.559010543106986e-14,
+            "bottom": 9.04691109394067e-14,
+            "left": 1.0177774980683254e-13,
+            "right": 7.237528875152536e-14
+          },
+          "edge_max_overall": 1.0177774980683254e-13,
+          "interior_texel_max": 0.07011778804958267,
+          "corner_uv_delta_vs_uvs_equirect_max": 0.0
+        },
+        "uvs_equirect": [
+          [
+            0.2603928479821195,
+            0.5338949056078693
+          ],
+          [
+            0.2963370803742028,
+            0.5154516836495207
+          ],
+          [
+            0.2963370803742028,
+            0.6142049371856558
+          ],
+          [
+            0.26039284261103235,
+            0.7195917729823421
+          ]
+        ],
+        "order": "TL,TR,BR,BL (v=0 top)",
+        "camera_xyz_used": [
+          17.44,
+          5.79,
+          0.236751413345337
+        ],
+        "default_yaw_rad_used": 2.042657303462474,
+        "front_facing": true,
+        "view_angle_from_normal_deg": 76.20276259608742,
+        "distance_to_center_m": 1.8265105112017712,
+        "occlusion_per_corner": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "occluders_per_corner": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "occluded": false,
+        "fully_occluded": false,
+        "occluded_fraction_grid9x9": 0.0,
+        "occluders_grid": {},
+        "uv_bilinear_vs_planar_px2k": {
+          "edge_max": {
+            "top": 0.17753592845978586,
+            "right": 6.153631147753913e-06,
+            "bottom": 3.4832907061777427,
+            "left": 6.220198326900583e-05
+          },
+          "edge_max_overall": 3.4832907061777427,
+          "interior_max_same_param": 20.85785423815206
+        },
+        "uv_source": "blender_3d_cam_local",
+        "tv_status": "FAIL",
+        "tv_status_reason": "planar interior_texel_max=0.0701 px2k >= 0.05; grazing angle 76.2 deg from screen normal",
+        "rendered": false,
+        "note": "Point not marker-rendered. Quad UVs valid only for a render from exactly camera_xyz_used / default_yaw_rad_used."
+      },
+      "tv_status": "FAIL",
+      "tv_status_reason": "planar interior_texel_max=0.0701 px2k >= 0.05; grazing angle 76.2 deg from screen normal",
+      "outdegree_visible": 1,
+      "visible_out": [
+        "P02_SOFA_WINDOWS"
+      ],
+      "hidden_out": [
+        "P01_LIVING_TV"
+      ],
+      "panos": {
+        "DAY": {
+          "4k": "PANOS4_P04_DAY.jpg",
+          "2k": "PANOS4_P04_DAY_2k.jpg"
+        },
+        "NIGHT": {
+          "4k": "PANOS4_P04_NIGHT.jpg",
+          "2k": "PANOS4_P04_NIGHT_2k.jpg"
+        }
+      }
+    }
+  ],
+  "transitions": [],
+  "entrance_door": {
+    "leaf_object": "Object793",
+    "plane_x": 18.004,
+    "center_y": 6.5332,
+    "width_m": 0.938,
+    "height_m": 2.131,
+    "floor_z_at_threshold": -1.3632484674453735,
+    "threshold_xyz": [
+      17.704,
+      6.5332,
+      -1.3632484674453735
+    ],
+    "label_xyz": [
+      17.954,
+      6.5332,
+      0.9016
+    ]
+  },
+  "pairwise_distances_m": [
+    {
+      "a": "P01_LIVING_TV",
+      "b": "P02_SOFA_WINDOWS",
+      "dist_m": 1.6824413808510548
+    },
+    {
+      "a": "P01_LIVING_TV",
+      "b": "P03_DINING",
+      "dist_m": 1.2554493219560885
+    },
+    {
+      "a": "P01_LIVING_TV",
+      "b": "P04_ENTRANCE",
+      "dist_m": 1.5923784098008864
+    },
+    {
+      "a": "P02_SOFA_WINDOWS",
+      "b": "P03_DINING",
+      "dist_m": 1.9193003933725434
+    },
+    {
+      "a": "P02_SOFA_WINDOWS",
+      "b": "P04_ENTRANCE",
+      "dist_m": 2.963393325227011
+    },
+    {
+      "a": "P03_DINING",
+      "b": "P04_ENTRANCE",
+      "dist_m": 1.2299406489745763
+    }
+  ],
+  "constraints": {
+    "eye_height_m": 1.6,
+    "clearance_min_m_64_rays": 0.5,
+    "clearance_preferred_m": 0.6,
+    "no_furniture_surface_under_camera_within_1.0_m": true,
+    "not_inside_furniture_footprint": true,
+    "link_distance_m": [
+      1.5,
+      3.0
+    ],
+    "min_visible_neighbors": 1,
+    "prefer_visible_neighbors": 2,
+    "graph_connected": true,
+    "hub_point_allowed": true
+  },
+  "owner_decisions": {
+    "night_exposure": 0.5,
+    "winlight_restore_from_baseline": "ACCEPTED",
+    "connectivity_relaxed": "deg>=1 connected; deg>=2 preferred; 5th hub allowed",
+    "clearance_relax_to_0.5_if_needed": true
+  },
+  "p01_replan": "Phase A review — living facing TV 2.2–3.2 m",
+  "final_graph": {
+    "degrees_out": {
+      "P01_LIVING_TV": 2,
+      "P02_SOFA_WINDOWS": 2,
+      "P03_DINING": 2,
+      "P04_ENTRANCE": 1
+    },
+    "directed_visible": {
+      "P01_LIVING_TV": [
+        "P03_DINING",
+        "P04_ENTRANCE"
+      ],
+      "P02_SOFA_WINDOWS": [
+        "P03_DINING",
+        "P04_ENTRANCE"
+      ],
+      "P03_DINING": [
+        "P01_LIVING_TV",
+        "P02_SOFA_WINDOWS"
+      ],
+      "P04_ENTRANCE": [
+        "P02_SOFA_WINDOWS"
+      ]
+    },
+    "directed_hidden": {
+      "P01_LIVING_TV": [],
+      "P02_SOFA_WINDOWS": [],
+      "P03_DINING": [],
+      "P04_ENTRANCE": [
+        "P01_LIVING_TV"
+      ]
+    },
+    "P01_P02_spacing_m": 0.7211102550927975,
+    "owner_accepted_P01_P02_spacing": true
+  }
+}

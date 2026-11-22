@@ -80,7 +80,7 @@ body.menu-open .mnav nav a:nth-child(2){transition-delay:.05s}body.menu-open .mn
 .hero{position:relative;height:100vh;height:100svh;min-height:600px;overflow:hidden;display:grid;place-items:center;text-align:center}
 .hero__media{position:absolute;inset:0;will-change:transform}
 .hero__video{width:100%;height:100%;object-fit:cover;transform:scale(1.06)}
-.hero__shade{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 55%,rgba(0,0,0,.25),rgba(0,0,0,.7) 75%),linear-gradient(180deg,rgba(0,0,0,.55),rgba(0,0,0,.05) 30%,rgba(0,0,0,.2) 60%,#000)}
+.hero__shade{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 55%,rgba(0,0,0,.42),rgba(0,0,0,.82) 75%),linear-gradient(180deg,rgba(0,0,0,.72),rgba(0,0,0,.28) 30%,rgba(0,0,0,.45) 60%,#000)}
 .hero__inner{position:relative;z-index:2;padding:0 var(--pad);text-shadow:0 2px 30px rgba(0,0,0,.55),0 1px 3px rgba(0,0,0,.4)}
 .hero__eyebrow{justify-content:center;color:var(--silver2)}
 .hero__eyebrow::after{content:"";width:28px;height:1px;background:var(--bronze)}

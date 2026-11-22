@@ -1,0 +1,918 @@
+{
+  "stage": "PANO-R1-ANTRE-REMOVE-MIDDLE-RING",
+  "schema_version": 3,
+  "updated": "2026-11-20T23:06:11.024083+00:00",
+  "eye_height_m": 1.6,
+  "warning": "Full-apartment tour extras V5. Load via pano-salon.html?extra=M566_PANOS_R1_FULL_V5.json&point=A03. Middle antre point removed; A03↔A01 FloorRing; ODA door from A01 only.",
+  "owner_notes": {
+    "start": "A03 ANTRE — giriş (PANOB1 owner-approved)",
+    "salon": "base M566_PANOS2_POINTS.json (4 PANOS4 points) — not duplicated",
+    "mutfak": "KB10 points inlined from M566_PANOS_KITCHEN.json (file untouched); NIGHT=REAL",
+    "dus_antre": "no link (en-suite)",
+    "salon_mutfak": "P03_DINING ↔ K01 (first KB10 point)",
+    "mutfak_antre_link": "A01 ↔ K02 (FIX1); door Object869 / B2 measure",
+    "antrewalk": "Middle antre point removed (ANTRE-REMOVE-MIDDLE-RING); corridor A03↔A01 direct",
+    "pkg1": "arrival_yaw on links; default_yaw unchanged; A00 start kept",
+    "pkg1fix1": "K03 walk transitions+arrival_yaw; DUS arrival retune; linked_points kitchen internal cleared",
+    "antre_swap": "A03 xyz from M566_PANOS_ANTRE_BANYO; panos from run_20261118_034521_panob1 finals; A00 removed (d=0.15m); A01/Axx-removed kept; dus_antre no link",
+    "antre_swap_fix2": "Remove A03→B01/K02/P04/ODA doors; keep A03→YATAK; walks via linked_points FloorRing (existing kind:point); no İleri thumbs",
+    "a01_swap": "A01 images -> PANOB1_A01; kitchen door circle Object869/814 at [18.6697,5.7684]",
+    "middle_ring_remove": "Remove middle antre point + its corridor rings + its ODA door; add A03↔A01 FloorRing; ODA door_circle on A01 (A03 not visible)",
+    "kitchen_rebuild_stage2": "V6: kitchen DAY->KR1_*_DAY_*_v2; NIGHT->KR1_*_NIGHT_*; Plane447 -3mm; night7 exp -1.15",
+    "oda_wallfix": "ODA-WALL-FIX2b: wall_3 accepted geom behind glass; white paint Line068.003; DSKJ353 ODA-side TV glass (report FAIL for regain exclude); edge magenta 0.",
+    "updated": "2026-11-21T14:15:42Z ODA-4K-V7 v3 panos"
+  },
+  "rooms": [
+    {
+      "room_id": "antre",
+      "label": "Antre",
+      "point_ids": [
+        "A03",
+        "A01"
+      ]
+    },
+    {
+      "room_id": "oda",
+      "label": "Oda",
+      "point_ids": [
+        "ODA"
+      ]
+    },
+    {
+      "room_id": "yatak",
+      "label": "Yatak",
+      "point_ids": [
+        "YATAK"
+      ]
+    },
+    {
+      "room_id": "banyo",
+      "label": "Banyo",
+      "point_ids": [
+        "B01"
+      ]
+    },
+    {
+      "room_id": "dus",
+      "label": "Duş",
+      "point_ids": [
+        "DUS"
+      ]
+    },
+    {
+      "room_id": "kitchen",
+      "label": "Mutfak",
+      "point_ids": [
+        "K01",
+        "K02",
+        "K03"
+      ]
+    }
+  ],
+  "points": [
+    {
+      "id": "A03",
+      "label": "Antre — giriş",
+      "room_id": "antre",
+      "xyz": [
+        19.1,
+        10.25,
+        0.23675
+      ],
+      "floor_z": -1.36325,
+      "eye_height_m": 1.6,
+      "default_yaw_rad": -2.9441970937399113,
+      "default_yaw_deg": -168.6901,
+      "render_camera_xyz": [
+        19.1,
+        10.25,
+        0.23675
+      ],
+      "status": "RENDERED",
+      "linked_points": [
+        {
+          "to": "A01",
+          "heading_yaw_rad": -3.022163727571454,
+          "distance_m": 3.7769034936042516,
+          "world_delta_xyz": [
+            -0.45000000000000284,
+            -3.75,
+            0.0
+          ],
+          "floor_delta_xyz": [
+            -0.45000000000000284,
+            -3.75,
+            -1.6
+          ],
+          "visible": true,
+          "visible_center": true,
+          "ring_samples_visible": 8,
+          "ring_samples_total": 8,
+          "blocked_by": null,
+          "visible_rule": "FIX2 floor ring: target floor (x,y,floor_z) relative to source eye"
+        }
+      ],
+      "panos": {
+        "DAY": {
+          "4k": "r1_full/R1_ANTRE_A03_DAY_4k.jpg",
+          "2k": "r1_full/R1_ANTRE_A03_DAY_2k.jpg"
+        },
+        "NIGHT": {
+          "4k": "r1_full/R1_ANTRE_A03_NIGHT_4k.jpg",
+          "2k": "r1_full/R1_ANTRE_A03_NIGHT_2k.jpg"
+        }
+      }
+    },
+    {
+      "id": "A01",
+      "label": "Antre — mutfak/banyo uç",
+      "room_id": "antre",
+      "xyz": [
+        18.65,
+        6.5,
+        0.23675
+      ],
+      "floor_z": -1.36325,
+      "eye_height_m": 1.6,
+      "default_yaw_rad": 0.0,
+      "default_yaw_deg": 0.0,
+      "render_camera_xyz": [
+        18.65,
+        6.5,
+        0.23675
+      ],
+      "status": "RENDERED",
+      "linked_points": [
+        {
+          "to": "A03",
+          "heading_yaw_rad": 0.1194289260183392,
+          "distance_m": 3.7769034936042516,
+          "world_delta_xyz": [
+            0.45000000000000284,
+            3.75,
+            0.0
+          ],
+          "floor_delta_xyz": [
+            0.45000000000000284,
+            3.75,
+            -1.6
+          ],
+          "visible": true,
+          "visible_center": true,
+          "ring_samples_visible": 8,
+          "ring_samples_total": 8,
+          "blocked_by": null,
+          "visible_rule": "FIX2 floor ring: target floor (x,y,floor_z) relative to source eye"
+        }
+      ],
+      "panos": {
+        "DAY": {
+          "4k": "r1_full/PANOB1_A01_DAY_4k.jpg",
+          "2k": "r1_full/PANOB1_A01_DAY_2k.jpg"
+        },
+        "NIGHT": {
+          "4k": "r1_full/PANOB1_A01_NIGHT_4k.jpg",
+          "2k": "r1_full/PANOB1_A01_NIGHT_2k.jpg"
+        }
+      }
+    },
+    {
+      "id": "B01",
+      "label": "Banyo",
+      "room_id": "banyo",
+      "xyz": [
+        20.15,
+        7.16,
+        0.23675
+      ],
+      "floor_z": -1.36325,
+      "eye_height_m": 1.6,
+      "default_yaw_rad": 2.3972672687827967,
+      "default_yaw_deg": 137.3532968661082,
+      "render_camera_xyz": [
+        20.15,
+        7.16,
+        0.23675
+      ],
+      "status": "RENDERED",
+      "linked_points": [],
+      "panos": {
+        "DAY": {
+          "4k": "r1_full/R1_BANYO_DAY_4k.jpg",
+          "2k": "r1_full/R1_BANYO_DAY_2k.jpg"
+        },
+        "NIGHT": {
+          "4k": "r1_full/R1_BANYO_NIGHT_4k.jpg",
+          "2k": "r1_full/R1_BANYO_NIGHT_2k.jpg"
+        }
+      }
+    },
+    {
+      "id": "ODA",
+      "label": "Oda",
+      "room_id": "oda",
+      "xyz": [
+        17.403540278348054,
+        7.6410229206085205,
+        0.236751413345337
+      ],
+      "floor_z": -1.363248586654663,
+      "eye_height_m": 1.6,
+      "default_yaw_rad": 0.0,
+      "default_yaw_deg": 0.0,
+      "render_camera_xyz": [
+        17.403540278348054,
+        7.6410229206085205,
+        0.236751413345337
+      ],
+      "status": "RENDERED",
+      "linked_points": [],
+      "panos": {
+        "DAY": {
+          "4k": "r1_full/R1_ODA_DAY_4k_v3.jpg",
+          "2k": "r1_full/R1_ODA_DAY_2k_v3.jpg"
+        },
+        "NIGHT": {
+          "4k": "r1_full/R1_ODA_NIGHT_4k_v3.jpg",
+          "2k": "r1_full/R1_ODA_NIGHT_2k_v3.jpg"
+        }
+      }
+    },
+    {
+      "id": "YATAK",
+      "label": "Yatak odası",
+      "room_id": "yatak",
+      "xyz": [
+        17.63094310760498,
+        12.240109252929688,
+        0.236751413345337
+      ],
+      "floor_z": -1.363248586654663,
+      "eye_height_m": 1.6,
+      "default_yaw_rad": 0.0,
+      "default_yaw_deg": 0.0,
+      "render_camera_xyz": [
+        17.63094310760498,
+        12.240109252929688,
+        0.236751413345337
+      ],
+      "status": "RENDERED",
+      "linked_points": [],
+      "panos": {
+        "DAY": {
+          "4k": "r1_full/R1_YATAK_DAY_4k.jpg",
+          "2k": "r1_full/R1_YATAK_DAY_2k.jpg"
+        },
+        "NIGHT": {
+          "4k": "r1_full/R1_YATAK_NIGHT_4k.jpg",
+          "2k": "r1_full/R1_YATAK_NIGHT_2k.jpg"
+        }
+      }
+    },
+    {
+      "id": "DUS",
+      "label": "Duş",
+      "room_id": "dus",
+      "xyz": [
+        18.7380466114391,
+        11.909886360168457,
+        0.236751413345337
+      ],
+      "floor_z": -1.363248586654663,
+      "eye_height_m": 1.6,
+      "default_yaw_rad": 0.0,
+      "default_yaw_deg": 0.0,
+      "render_camera_xyz": [
+        18.7380466114391,
+        11.909886360168457,
+        0.236751413345337
+      ],
+      "status": "RENDERED",
+      "linked_points": [],
+      "panos": {
+        "DAY": {
+          "4k": "r1_full/R1_DUS_DAY_4k.jpg",
+          "2k": "r1_full/R1_DUS_DAY_2k.jpg"
+        },
+        "NIGHT": {
+          "4k": "r1_full/R1_DUS_NIGHT_4k.jpg",
+          "2k": "r1_full/R1_DUS_NIGHT_2k.jpg"
+        }
+      }
+    },
+    {
+      "id": "K01",
+      "label": "Mutfak — ada / balkon",
+      "room_id": "kitchen",
+      "xyz": [
+        19.83329963684082,
+        2.3299999237060547,
+        0.25780001282691956
+      ],
+      "floor_z": -1.3422000408172607,
+      "eye_height_m": 1.6,
+      "default_yaw_rad": 1.9451245069503784,
+      "default_yaw_deg": 111.44742487572185,
+      "render_camera_xyz": [
+        19.83329963684082,
+        2.3299999237060547,
+        0.25780001282691956
+      ],
+      "status": "RENDERED",
+      "linked_points": [
+        {
+          "to": "K03",
+          "heading_yaw_rad": 0.04074771263806581,
+          "distance_m": 2.9776718617911513,
+          "world_delta_xyz": [
+            0.12129974365234375,
+            2.9752001762390137,
+            0.0
+          ],
+          "floor_delta_xyz": [
+            0.12129974365234375,
+            2.9752001762390137,
+            -1.5999999344348907
+          ],
+          "visible": true,
+          "visible_center": true,
+          "ring_samples_visible": 8,
+          "ring_samples_total": 8,
+          "blocked_by": null,
+          "visible_rule": "FIX2 floor ring: target floor (x,y,floor_z) relative to source eye"
+        }
+      ],
+      "panos": {
+        "DAY": {
+          "4k": "r1_full/KR1_K01_DAY_4k_v2.jpg",
+          "2k": "r1_full/KR1_K01_DAY_2k_v2.jpg"
+        },
+        "NIGHT": {
+          "4k": "r1_full/KR1_K01_NIGHT_4k.jpg",
+          "2k": "r1_full/KR1_K01_NIGHT_2k.jpg"
+        }
+      }
+    },
+    {
+      "id": "K02",
+      "label": "Mutfak — antre kapısı",
+      "room_id": "kitchen",
+      "xyz": [
+        18.63319969177246,
+        5.392600059509277,
+        0.25780001282691956
+      ],
+      "floor_z": -1.3422001600265503,
+      "eye_height_m": 1.6,
+      "default_yaw_rad": 2.090214729309082,
+      "default_yaw_deg": 119.76048226549021,
+      "render_camera_xyz": [
+        18.63319969177246,
+        5.392600059509277,
+        0.25780001282691956
+      ],
+      "status": "RENDERED",
+      "linked_points": [
+        {
+          "to": "K03",
+          "heading_yaw_rad": 1.6368420831059418,
+          "distance_m": 1.3242869365371677,
+          "world_delta_xyz": [
+            1.3213996887207031,
+            -0.08739995956420898,
+            0.0
+          ],
+          "floor_delta_xyz": [
+            1.3213996887207031,
+            -0.08739995956420898,
+            -1.5999999344348907
+          ],
+          "visible": true,
+          "visible_center": true,
+          "ring_samples_visible": 8,
+          "ring_samples_total": 8,
+          "blocked_by": null,
+          "visible_rule": "FIX2 floor ring: target floor (x,y,floor_z) relative to source eye"
+        }
+      ],
+      "panos": {
+        "DAY": {
+          "4k": "r1_full/KR1_K02_DAY_4k_v2.jpg",
+          "2k": "r1_full/KR1_K02_DAY_2k_v2.jpg"
+        },
+        "NIGHT": {
+          "4k": "r1_full/KR1_K02_NIGHT_4k.jpg",
+          "2k": "r1_full/KR1_K02_NIGHT_2k.jpg"
+        }
+      }
+    },
+    {
+      "id": "K03",
+      "label": "Mutfak — tezgah",
+      "room_id": "kitchen",
+      "xyz": [
+        19.954599380493164,
+        5.305200099945068,
+        0.25780001282691956
+      ],
+      "floor_z": -1.3421999216079712,
+      "eye_height_m": 1.6,
+      "default_yaw_rad": -2.050809144973755,
+      "default_yaw_deg": -117.50270859382914,
+      "render_camera_xyz": [
+        19.954599380493164,
+        5.305200099945068,
+        0.25780001282691956
+      ],
+      "status": "RENDERED",
+      "linked_points": [
+        {
+          "to": "K01",
+          "heading_yaw_rad": -3.1008449409517276,
+          "distance_m": 2.9776718617911513,
+          "world_delta_xyz": [
+            -0.12129974365234375,
+            -2.9752001762390137,
+            0.0
+          ],
+          "floor_delta_xyz": [
+            -0.12129974365234375,
+            -2.9752001762390137,
+            -1.6000000536441803
+          ],
+          "visible": true,
+          "visible_center": true,
+          "ring_samples_visible": 8,
+          "ring_samples_total": 8,
+          "blocked_by": null,
+          "visible_rule": "FIX2 floor ring: target floor (x,y,floor_z) relative to source eye"
+        },
+        {
+          "to": "K02",
+          "heading_yaw_rad": -1.5047505704838515,
+          "distance_m": 1.3242869365371677,
+          "world_delta_xyz": [
+            -1.3213996887207031,
+            0.08739995956420898,
+            0.0
+          ],
+          "floor_delta_xyz": [
+            -1.3213996887207031,
+            0.08739995956420898,
+            -1.6000001728534698
+          ],
+          "visible": true,
+          "visible_center": true,
+          "ring_samples_visible": 8,
+          "ring_samples_total": 8,
+          "blocked_by": null,
+          "visible_rule": "FIX2 floor ring: target floor (x,y,floor_z) relative to source eye"
+        }
+      ],
+      "panos": {
+        "DAY": {
+          "4k": "r1_full/KR1_K03_DAY_4k_v2.jpg",
+          "2k": "r1_full/KR1_K03_DAY_2k_v2.jpg"
+        },
+        "NIGHT": {
+          "4k": "r1_full/KR1_K03_NIGHT_4k.jpg",
+          "2k": "r1_full/KR1_K03_NIGHT_2k.jpg"
+        }
+      }
+    }
+  ],
+  "transitions": [
+    {
+      "id": "door_r1_antre_salon",
+      "type": "door",
+      "label": "Door",
+      "temporary": false,
+      "from_point": "A01",
+      "to_point": "P04_ENTRANCE",
+      "door_xyz": [
+        17.9365,
+        6.4528,
+        0.23675
+      ],
+      "threshold_xyz": [
+        17.9365,
+        6.4528,
+        -1.36325
+      ],
+      "threshold_back_xyz": [
+        17.9365,
+        6.4528,
+        -1.363248586654663
+      ],
+      "label_xyz": [
+        17.9365,
+        6.4528,
+        0.80675
+      ],
+      "visible_from": {
+        "A01": true,
+        "P04_ENTRANCE": true
+      },
+      "bidirectional": true,
+      "hotspot_style": "door_circle_thumb",
+      "hotspot_xyz_by_source": {
+        "A01": [
+          18.08617285917777,
+          6.462701273935796,
+          0.23675
+        ],
+        "P04_ENTRANCE": [
+          17.84656956856322,
+          6.332747855072912,
+          0.23675
+        ]
+      },
+      "hotspot_note": "attempt02b: door from A01; FIX1 door_xyz kept; +0.15m toward source; Z=source eye; u=0.5+atan2(dx,dy)/(2π)",
+      "thumbnail_by_source": {
+        "A01": "r1_full/thumbs/THUMB_A01_to_P04_ENTRANCE.jpg",
+        "P04_ENTRANCE": "r1_full/thumbs/THUMB_P04_ENTRANCE_to_A01.jpg"
+      },
+      "thumbnail_label_by_source": {
+        "A01": "Salon",
+        "P04_ENTRANCE": "Antre"
+      },
+      "u_by_source": {
+        "A01": 0.23948677805831609
+      },
+      "assigned_antre_point": "A01",
+      "arrival_yaw_back_rad": 0.4584116476219821
+    },
+    {
+      "id": "door_r1_antre_banyo",
+      "type": "door",
+      "label": "Door",
+      "temporary": false,
+      "from_point": "A01",
+      "to_point": "B01",
+      "door_xyz": [
+        19.4041,
+        6.5018,
+        0.23675
+      ],
+      "threshold_xyz": [
+        19.4041,
+        6.5018,
+        -1.36325
+      ],
+      "threshold_back_xyz": [
+        19.4041,
+        6.5018,
+        -1.36325
+      ],
+      "label_xyz": [
+        19.4041,
+        6.5018,
+        0.80675
+      ],
+      "visible_from": {
+        "A01": true,
+        "B01": true
+      },
+      "bidirectional": true,
+      "hotspot_style": "door_circle_thumb",
+      "hotspot_xyz_by_source": {
+        "A01": [
+          19.254100427313425,
+          6.501441958320069,
+          0.23675
+        ],
+        "B01": [
+          19.516571717867013,
+          6.6010477338786275,
+          0.23675
+        ]
+      },
+      "hotspot_note": "attempt02b: door from A01; FIX1 door_xyz kept; +0.15m toward source; Z=source eye; u=0.5+atan2(dx,dy)/(2π)",
+      "thumbnail_by_source": {
+        "A01": "r1_full/thumbs/THUMB_A01_to_B01.jpg",
+        "B01": "r1_full/thumbs/THUMB_B01_to_A01.jpg"
+      },
+      "thumbnail_label_by_source": {
+        "A01": "Banyo",
+        "B01": "Antre"
+      },
+      "u_by_source": {
+        "A01": 0.749620105617965
+      },
+      "assigned_antre_point": "A01",
+      "arrival_yaw_rad": 0.22072660920869722,
+      "arrival_yaw_back_rad": -0.43933136500429937
+    },
+    {
+      "id": "door_r1_antre_oda",
+      "type": "door",
+      "label": "Door",
+      "temporary": false,
+      "from_point": "A01",
+      "to_point": "ODA",
+      "door_xyz": [
+        18.074,
+        7.69285,
+        0.23675
+      ],
+      "threshold_xyz": [
+        18.074,
+        7.69285,
+        -1.36325
+      ],
+      "threshold_back_xyz": [
+        18.074,
+        7.69285,
+        -1.363248586654663
+      ],
+      "label_xyz": [
+        18.074,
+        7.69285,
+        0.80675
+      ],
+      "visible_from": {
+        "A01": true,
+        "ODA": true
+      },
+      "bidirectional": true,
+      "hotspot_style": "door_circle_thumb",
+      "hotspot_xyz_by_source": {
+        "A01": [
+          18.13922534322908,
+          7.557773523140965,
+          0.23675
+        ],
+        "ODA": [
+          17.92444615764894,
+          7.681289366884364,
+          0.236751413345337
+        ]
+      },
+      "hotspot_note": "REMOVE-MIDDLE-RING: ODA door centre XY [18.074,7.69285]; hotspot=door+0.15m toward source; Z=source eye; door_circle_thumb; visible from A01 only (not A03 — vestiyer blocks)",
+      "thumbnail_by_source": {
+        "A01": "r1_full/thumbs/THUMB_A01_to_ODA.jpg",
+        "ODA": "r1_full/thumbs/THUMB_ODA_to_A01.jpg"
+      },
+      "thumbnail_label_by_source": {
+        "A01": "Oda",
+        "ODA": "Antre"
+      },
+      "door_objects": [
+        "Plane2115538502",
+        "Plane2115538493"
+      ],
+      "u_by_source": {
+        "A01": 0.42840323699027105
+      },
+      "assigned_antre_point": "A01",
+      "arrival_yaw_rad": -1.64794371807414,
+      "arrival_yaw_back_rad": -0.4498557293843477,
+      "yaw_to_target_rad": {
+        "A01": -0.4498557293843477
+      }
+    },
+    {
+      "id": "door_r1_antre_mutfak",
+      "type": "door",
+      "label": "Door",
+      "temporary": false,
+      "from_point": "A01",
+      "to_point": "K02",
+      "door_xyz": [
+        18.66968822479248,
+        5.768395185470581,
+        0.24727500641345979
+      ],
+      "threshold_xyz": [
+        18.66968822479248,
+        5.768395185470581,
+        -1.36325
+      ],
+      "threshold_back_xyz": [
+        18.66968822479248,
+        5.768395185470581,
+        -1.3421999871730805
+      ],
+      "label_xyz": [
+        18.66968822479248,
+        5.768395185470581,
+        0.8172750064134597
+      ],
+      "visible_from": {
+        "A01": true,
+        "K02": true
+      },
+      "bidirectional": true,
+      "hotspot_style": "door_circle_thumb",
+      "hotspot_xyz_by_source": {
+        "A01": [
+          18.66565303411149,
+          5.918340899768016,
+          0.23675
+        ],
+        "K02": [
+          18.65519186738175,
+          5.619097309994001,
+          0.25780001282691956
+        ]
+      },
+      "hotspot_note": "A01-SWAP: kitchen door Object869/814 centre XY [18.6697,5.7684]; hotspot = door + 0.15m toward source; Z=source eye; door_circle_thumb",
+      "door_object": "Object869",
+      "thumbnail_by_source": {
+        "A01": "r1_full/thumbs/THUMB_A01_to_K02.jpg",
+        "K02": "r1_full/thumbs/THUMB_K02_to_A01.jpg"
+      },
+      "thumbnail_label_by_source": {
+        "A01": "Mutfak",
+        "K02": "Antre"
+      },
+      "u_by_source": {
+        "A01": 0.9957180131425158
+      },
+      "assigned_antre_point": "A01",
+      "arrival_yaw_rad": 2.6805752782681544,
+      "arrival_yaw_back_rad": 0.013582114125923696,
+      "yaw_to_target_rad": {
+        "A01": 3.114688136681312
+      }
+    },
+    {
+      "id": "door_r1_yatak_dus",
+      "type": "door",
+      "label": "Door",
+      "temporary": false,
+      "from_point": "YATAK",
+      "to_point": "DUS",
+      "door_xyz": [
+        18.18,
+        12.07,
+        0.23675
+      ],
+      "threshold_xyz": [
+        18.18,
+        12.07,
+        -1.363248586654663
+      ],
+      "threshold_back_xyz": [
+        18.18,
+        12.07,
+        -1.363248586654663
+      ],
+      "label_xyz": [
+        18.18,
+        12.07,
+        0.80675
+      ],
+      "visible_from": {
+        "YATAK": true,
+        "DUS": true
+      },
+      "bidirectional": true,
+      "hotspot_style": "door_circle_thumb",
+      "hotspot_xyz_by_source": {
+        "YATAK": [
+          18.036719141836123,
+          12.114391392001409,
+          0.23675
+        ],
+        "DUS": [
+          18.324182656728226,
+          12.028631394768611,
+          0.23675
+        ]
+      },
+      "hotspot_note": "R1-FULL: door mid XY + 0.15 m toward source; Z = source eye; yaw/pitch recomputed for Phase B cams",
+      "thumbnail_by_source": {
+        "YATAK": "r1_full/thumbs/THUMB_YATAK_to_DUS.jpg",
+        "DUS": "r1_full/thumbs/THUMB_DUS_to_YATAK.jpg"
+      },
+      "thumbnail_label_by_source": {
+        "YATAK": "Duş",
+        "DUS": "Yatak"
+      },
+      "arrival_yaw_rad": -2.617993877991495,
+      "arrival_yaw_back_rad": -2.2244525193360856
+    },
+    {
+      "id": "door_r1_salon_mutfak",
+      "type": "door",
+      "label": "Door",
+      "temporary": false,
+      "from_point": "P03_DINING",
+      "to_point": "K01",
+      "door_xyz": [
+        17.55,
+        4.55,
+        0.26
+      ],
+      "threshold_xyz": [
+        17.55,
+        4.55,
+        -1.33766508102417
+      ],
+      "threshold_back_xyz": [
+        17.55,
+        4.55,
+        -1.3421999871730805
+      ],
+      "label_xyz": [
+        17.55,
+        4.55,
+        0.83
+      ],
+      "visible_from": {
+        "P03_DINING": true,
+        "K01": true
+      },
+      "bidirectional": true,
+      "hotspot_style": "door_circle_thumb",
+      "hotspot_xyz_by_source": {
+        "P03_DINING": [
+          17.414135419066533,
+          4.613567410264799,
+          0.26
+        ],
+        "K01": [
+          17.657546285010575,
+          4.445435203914393,
+          0.26
+        ]
+      },
+      "hotspot_note": "R1-FULL: door mid XY + 0.15 m toward source; Z = source eye; yaw/pitch recomputed for Phase B cams",
+      "thumbnail_by_source": {
+        "P03_DINING": "r1_full/thumbs/THUMB_P03_DINING_to_K01.jpg",
+        "K01": "r1_full/thumbs/THUMB_K01_to_P03_DINING.jpg"
+      },
+      "thumbnail_label_by_source": {
+        "P03_DINING": "Mutfak",
+        "K01": "Salon"
+      },
+      "arrival_yaw_rad": -0.300278198524337
+    },
+    {
+      "id": "door_r1_A03_YATAK",
+      "type": "door",
+      "label": "Door",
+      "temporary": false,
+      "from_point": "A03",
+      "to_point": "YATAK",
+      "door_xyz": [
+        18.05,
+        10.4,
+        0.23675
+      ],
+      "threshold_xyz": [
+        18.05,
+        10.4,
+        -1.36325
+      ],
+      "threshold_back_xyz": [
+        18.05,
+        10.4,
+        -1.36325
+      ],
+      "label_xyz": [
+        18.05,
+        10.4,
+        0.80675
+      ],
+      "visible_from": {
+        "A03": true,
+        "YATAK": true
+      },
+      "bidirectional": true,
+      "hotspot_style": "door_circle_thumb",
+      "hotspot_xyz_by_source": {
+        "A03": [
+          18.198492424049174,
+          10.378786796564404,
+          0.23675
+        ],
+        "YATAK": [
+          18.016692577896418,
+          10.546255309759385,
+          0.236751413345337
+        ]
+      },
+      "hotspot_note": "ANTRE-SWAP: door centre from plan; hotspot = door + 0.15m toward source; yaw=atan2(dx,dy); u=0.5+yaw/(2π)",
+      "thumbnail_by_source": {
+        "A03": "r1_full/thumbs/THUMB_A00_to_YATAK.jpg",
+        "YATAK": "r1_full/thumbs/THUMB_YATAK_to_A00.jpg"
+      },
+      "thumbnail_label_by_source": {
+        "A03": "Yatak",
+        "YATAK": "Antre"
+      },
+      "u_by_source": {
+        "A03": 0.27258361765043326
+      },
+      "assigned_antre_point": "A03",
+      "yaw_to_target_rad": {
+        "A03": -1.4288992721907325
+      },
+      "arrival_yaw_rad": -2.2244525193360856,
+      "arrival_yaw_back_rad": -2.9441976605184865
+    }
+  ],
+  "s1_render_point": "A03"
+}

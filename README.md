@@ -9,4 +9,4 @@ npm run build
 ```
 
 ## Tour URL
-Set `VITE_TOUR_URL` (default `http://localhost:5170/pano-salon.html?point=A03`).
+Set `VITE_TOUR_URL` (default `/pano-salon.html?point=A03`).

@@ -79,7 +79,7 @@ export default function App() {
     const v = videoRef.current;
     if (!v) return;
     if (window.matchMedia('(max-width: 820px)').matches) {
-      v.poster = '/assets/img/hero_poster_m.jpg';
+      v.poster = '/assets/img/hero_poster_m_full.jpg';
     }
     v.play().catch(() => {});
   }, []);
@@ -130,9 +130,10 @@ export default function App() {
   );
 
   const openTour = useCallback(() => {
-    const url =
-      import.meta.env.VITE_TOUR_URL || 'http://localhost:5170/pano-salon.html?point=A03';
-    window.open(url, '_blank', 'noopener,noreferrer');
+    const url = import.meta.env.VITE_TOUR_URL || '/pano-salon.html?point=A03';
+    const mobile = window.matchMedia('(max-width: 820px), (hover: none)').matches;
+    if (mobile) window.location.assign(url);
+    else window.open(url, '_blank', 'noopener,noreferrer');
   }, []);
 
   const openGalleryLb = useCallback(
@@ -269,10 +270,10 @@ export default function App() {
               loop
               playsInline
               preload="auto"
-              poster="/assets/img/hero_poster.jpg"
+              poster="/assets/img/hero_poster_full.jpg"
             >
-              <source src="/assets/video/hero-720.mp4" type="video/mp4" media="(max-width: 820px)" />
-              <source src="/assets/video/hero-1280.mp4" type="video/mp4" />
+              <source src="/assets/video/hero-720-full.mp4" type="video/mp4" media="(max-width: 820px)" />
+              <source src="/assets/video/hero-1280-full.mp4" type="video/mp4" />
             </video>
             <div className="hero__shade" />
           </div>
