@@ -130,7 +130,8 @@ export default function App() {
   );
 
   const openTour = useCallback(() => {
-    const url = import.meta.env.VITE_TOUR_URL || 'http://localhost:5170/pano-salon.html';
+    const url =
+      import.meta.env.VITE_TOUR_URL || 'http://localhost:5170/pano-salon.html?point=A03';
     window.open(url, '_blank', 'noopener,noreferrer');
   }, []);
 
