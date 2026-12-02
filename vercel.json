@@ -1,7 +1,7 @@
 {
   "rewrites": [
     {
-      "source": "/((?!exterior-tour\\.html|pano-salon\\.html|ext360/|panos1/|menu1/|models/|data/|assets/).*)",
+      "source": "/((?!exterior-tour\\.html|pano-salon\\.html|ext360/|daire-secici/|panos1/|menu1/|models/|data/|assets/).*)",
       "destination": "/index.html"
     }
   ]

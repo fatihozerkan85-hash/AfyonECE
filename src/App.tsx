@@ -17,10 +17,11 @@ gsap.registerPlugin(ScrollTrigger);
 const NAV: { href: string; key: I18nKey; n: string }[] = [
   { href: '#proje', key: 'nav.project', n: '01' },
   { href: '#daire', key: 'nav.unit', n: '02' },
-  { href: '#tur', key: 'nav.tour', n: '03' },
-  { href: '#galeri', key: 'nav.gallery', n: '04' },
-  { href: '#konum', key: 'nav.location', n: '05' },
-  { href: '#iletisim', key: 'nav.contact', n: '06' },
+  { href: '/daire-secici/', key: 'nav.picker', n: '03' },
+  { href: '#tur', key: 'nav.tour', n: '04' },
+  { href: '#galeri', key: 'nav.gallery', n: '05' },
+  { href: '#konum', key: 'nav.location', n: '06' },
+  { href: '#iletisim', key: 'nav.contact', n: '07' },
 ];
 
 function RevealHtml({
@@ -121,7 +122,10 @@ export default function App() {
 
   const onNav = useCallback(
     (e: React.MouseEvent<HTMLAnchorElement>, href: string) => {
-      if (!href.startsWith('#')) return;
+      if (!href.startsWith('#')) {
+        setMenuOpen(false);
+        return;
+      }
       e.preventDefault();
       setMenuOpen(false);
       scrollToId(href.slice(1), lenisRef.current);
