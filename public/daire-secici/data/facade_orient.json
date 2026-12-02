@@ -1,0 +1,63 @@
+{
+  "generated": "2026-11-07T19:18:17.812Z",
+  "source": "refs/source/5202-4_NORMAL.pdf",
+  "dualFacade": true,
+  "axes": {
+    "+Z": "üst YOL (street_a / ön)",
+    "-Z": "alt YOL (street_b / arka)",
+    "-X": "batı uç (daire 3)",
+    "+X": "doğu uç (daire 6)"
+  },
+  "unitOrient": {
+    "1": {
+      "facing": "street_a",
+      "axis": "+Z",
+      "label_tr": "Üst YOL (ön)",
+      "sign": 1,
+      "side": "right"
+    },
+    "2": {
+      "facing": "street_a",
+      "axis": "+Z",
+      "label_tr": "Üst YOL (ön)",
+      "sign": 1,
+      "side": "left"
+    },
+    "3": {
+      "facing": "end_west",
+      "axis": "-X",
+      "label_tr": "Batı uç",
+      "sign": -1,
+      "side": "mid"
+    },
+    "4": {
+      "facing": "street_b",
+      "axis": "-Z",
+      "label_tr": "Alt YOL (arka)",
+      "sign": -1,
+      "side": "left"
+    },
+    "5": {
+      "facing": "street_b",
+      "axis": "-Z",
+      "label_tr": "Alt YOL (arka)",
+      "sign": -1,
+      "side": "right"
+    },
+    "6": {
+      "facing": "end_east",
+      "axis": "+X",
+      "label_tr": "Doğu uç",
+      "sign": 1,
+      "side": "mid"
+    }
+  },
+  "dims_m": {
+    "buildW": 19,
+    "buildD": 24,
+    "bayW": 7.4,
+    "bayD": 11.2,
+    "floors": 6
+  },
+  "bytes": 455676
+}

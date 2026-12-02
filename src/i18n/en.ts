@@ -3,6 +3,7 @@ import type { I18nKey } from './tr';
 const en: Record<I18nKey, string> = {
   "nav.project": "Project",
   "nav.unit": "Residence",
+  "nav.picker": "Unit Finder",
   "nav.tour": "Virtual Tour",
   "nav.gallery": "Gallery",
   "nav.location": "Location",

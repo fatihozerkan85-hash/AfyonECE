@@ -1,6 +1,7 @@
 const tr = {
   "nav.project": "Proje",
   "nav.unit": "Daire",
+  "nav.picker": "Daire Seçici",
   "nav.tour": "Sanal Tur",
   "nav.gallery": "Galeri",
   "nav.location": "Konum",
