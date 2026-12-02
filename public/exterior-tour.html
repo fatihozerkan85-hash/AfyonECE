@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#070809" />
+    <title>ECE Prestige — Dış Cephe 360°</title>
+    <script type="module" crossorigin src="/assets/exteriorTour-CGWJf8CZ.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/three.module-kMUOf427.js">
+    <link rel="stylesheet" crossorigin href="/assets/exteriorTour-Bdm6NXhZ.css">
+  </head>
+  <body>
+    <div id="view" aria-label="Dış cephe 360 derece görünüm"></div>
+    <div class="hud">
+      <div class="topbar">
+        <div class="brand">
+          <strong>ECE Prestige</strong>
+          <span>Dış cephe 360° · daire seçin</span>
+        </div>
+        <div class="controls" role="toolbar" aria-label="Görünüm kontrolleri">
+          <div class="group" role="group" aria-label="Mevsim">
+            <button type="button" data-group="season" data-value="summer" aria-pressed="true">Yaz</button>
+            <button type="button" data-group="season" data-value="winter" aria-pressed="false">Kış</button>
+          </div>
+          <div class="group" role="group" aria-label="Gün dilimi">
+            <button type="button" data-group="tod" data-value="day" aria-pressed="true">Gündüz</button>
+            <button type="button" data-group="tod" data-value="night" aria-pressed="false">Gece</button>
+          </div>
+          <div class="group" role="group" aria-label="Bakış noktası">
+            <button type="button" data-group="view" data-value="S_STREET" aria-pressed="true">Güney</button>
+            <button type="button" data-group="view" data-value="N_STREET" aria-pressed="false">Kuzey</button>
+            <button type="button" data-group="view" data-value="DRONE" aria-pressed="false">Drone</button>
+          </div>
+        </div>
+      </div>
+      <div class="hint" id="hint">Sürükleyerek bakın · daireye gelince vurgulanır · tıklayınca iç tura geçersiniz</div>
+    </div>
+    <div class="tip" id="tip" role="status"></div>
+    <div class="loader" id="loader"><span></span></div>
+    <div class="fade" id="fade" aria-hidden="true"></div>
+
+  </body>
+</html>
